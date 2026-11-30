@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 2,
+  "id": "kci-2026-12-01-kr-am",
+  "articleId": "KCI-20261201-KR-AM",
+  "stream": "KR_NEWS",
+  "slot": "KR_AM",
+  "edition": "KR_NEWS / KR_AM — 01/12/2026 KST",
+  "format": "digest",
+  "dataAsOf": "2026-12-01T08:00:00+09:00",
+  "status": "REVIEW_REQUIRED",
+  "template": "KciNewsDaily",
+  "headline": "Hàn Quốc trước giờ công bố xuất khẩu: ba tín hiệu cần theo dõi",
+  "voiceProvider": "vieneu",
+  "voiceName": "Thùy Dung",
+  "voiceSpeed": 1,
+  "editingProfile": "KCI_EDIT_20261026_V1",
+  "articlePath": "editorial/2026-12-01/kr-am.md",
+  "eventKeys": [
+    "kr-nov-export-release-preview-2026-12-01",
+    "kr-foreign-flow-close-2026-11-30",
+    "kr-fss-fund-plan-deadline-2026-12-01"
+  ],
+  "metadata": {
+    "articleId": "KCI-20261201-KR-AM",
+    "stream": "KR_NEWS",
+    "slot": "KR_AM",
+    "articlePath": "editorial/2026-12-01/kr-am.md",
+    "eventKeys": [
+      "kr-nov-export-release-preview-2026-12-01",
+      "kr-foreign-flow-close-2026-11-30",
+      "kr-fss-fund-plan-deadline-2026-12-01"
+    ],
+    "reviewOnly": true,
+    "newsroomStyle": "PERSONAL_FINANCIAL_NEWSROOM_V1"
+  },
+  "sourceDisclaimer": "Cutoff 08:00 KST; báo cáo cả tháng chưa công bố; số KRX là phiên trước, không phải giá trực tiếp; nguồn KRX trực tiếp chưa xác minh, hai báo đối chiếu.",
+  "sourceLedger": [
+    {
+      "id": "reuters-export",
+      "title": "Reuters 27/11: khảo sát xuất khẩu tháng 11",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-seen-posting-fastest-growth-over-50-years-ai-chip-2026-11-27/",
+      "eventDate": "2026-11-27",
+      "kind": "secondary",
+      "facts": [
+        "Dự báo trung vị tăng 96,8% so cùng kỳ; công bố dự kiến 09:00 KST 1/12.",
+        "Xuất khẩu chip 1–20/11 tăng 294,4%, gần nửa tổng kim ngạch."
+      ],
+      "checkedAt": "2026-12-01T08:03:00+09:00"
+    },
+    {
+      "id": "customs",
+      "title": "Hải quan Hàn Quốc: số sơ bộ 1–20/11",
+      "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10184283&nttSnUrl=5b141dccc13a13335fe32982d23af29d",
+      "eventDate": "2026-11-23",
+      "kind": "primary",
+      "facts": [
+        "Xuất khẩu 77,4 tỷ USD, tăng 101,5%; bình quân ngày tăng 95,2%."
+      ],
+      "checkedAt": "2026-12-01T08:03:00+09:00"
+    },
+    {
+      "id": "yonhap-close",
+      "title": "Yonhap 30/11 16:44: đóng cửa KOSPI",
+      "url": "https://en.yna.co.kr/view/AEN20261130008252320",
+      "eventDate": "2026-11-30",
+      "kind": "secondary",
+      "facts": [
+        "KOSPI đóng cửa 5.221,17, tăng 6,21%; khối ngoại mua ròng 2,87 nghìn tỷ won."
+      ],
+      "checkedAt": "2026-12-01T08:03:00+09:00"
+    },
+    {
+      "id": "aju-close",
+      "title": "Aju 30/11: dữ liệu KRX",
+      "url": "https://www.ajunews.com/view/20261130153841451",
+      "eventDate": "2026-11-30",
+      "kind": "secondary",
+      "facts": [
+        "KOSPI tăng 6,21%; khối ngoại mua ròng 2,8696 nghìn tỷ won."
+      ],
+      "checkedAt": "2026-12-01T08:03:00+09:00"
+    },
+    {
+      "id": "money-fund",
+      "title": "MoneyToday 30/11 16:53: kế hoạch góp vốn",
+      "url": "https://www.mt.co.kr/en/stock/2026/11/30/2026113014450136769",
+      "eventDate": "2026-11-30",
+      "kind": "secondary",
+      "facts": [
+        "Các tổ chức tài chính dự kiến nộp kế hoạch góp vốn cho FSS trước 1/12."
+      ],
+      "checkedAt": "2026-12-01T08:03:00+09:00"
+    },
+    {
+      "id": "reuters-fund",
+      "title": "Reuters 30/11: quỹ bình ổn",
+      "url": "https://www.reuters.com/world/south-korea-expand-stock-stabilisation-fund-after-market-slump-2026-11-30/",
+      "eventDate": "2026-11-30",
+      "kind": "secondary",
+      "facts": [
+        "Cam kết hiện hữu 10,76 nghìn tỷ won; đồng ý mở rộng nhưng chưa chốt quy mô."
+      ],
+      "checkedAt": "2026-12-01T08:03:00+09:00"
+    }
+  ],
+  "hook": {
+    "spoken": "Chín giờ sáng nay, xuất khẩu Hàn Quốc sẽ có một phép thử lớn.",
+    "candidates": [
+      {
+        "text": "Chín giờ sáng nay, xuất khẩu Hàn Quốc sẽ có một phép thử lớn.",
+        "style": "upcoming-data",
+        "score": 96
+      },
+      {
+        "text": "Xuất khẩu được dự báo tăng gần gấp đôi, nhưng con số thực tế sẽ nói gì?",
+        "style": "forecast-contrast",
+        "score": 94
+      },
+      {
+        "text": "Sau phiên KOSPI tăng mạnh, ba tín hiệu nào đáng chú ý sáng nay?",
+        "style": "three-signals",
+        "score": 91
+      }
+    ]
+  },
+  "cta": {
+    "type": "comment",
+    "question": "Bạn sẽ chú ý điều gì nhất trong báo cáo xuất khẩu tháng mười một?",
+    "spoken": "Bạn sẽ chú ý điều gì nhất trong báo cáo xuất khẩu tháng mười một? Mời bạn bình luận và theo dõi kênh để cập nhật kết quả nhé!",
+    "screenHeadline": "BẠN CHÚ Ý ĐIỀU GÌ?",
+    "screenSubline": "Bình luận · Theo dõi kênh"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "PHÉP THỬ XUẤT KHẨU",
+      "screenText": "PHÉP THỬ XUẤT KHẨU",
+      "eyebrow": "HÀN QUỐC · SÁNG 01/12",
+      "headline": "PHÉP THỬ XUẤT KHẨU",
+      "summary": "Dự báo Reuters · chưa công bố",
+      "voiceText": "Chín giờ sáng nay, xuất khẩu Hàn Quốc sẽ có một phép thử lớn. Reuters khảo sát các chuyên gia và ghi nhận dự báo kim ngạch tháng mười một tăng gần gấp đôi so với cùng kỳ. Nhưng đây mới là kỳ vọng, chưa phải kết quả chính thức.",
+      "source": "reuters-export",
+      "sourceIds": [
+        "reuters-export"
+      ],
+      "visual": {
+        "kind": "spotlight",
+        "value": "+96,8%",
+        "qualifier": "Dự báo tăng trưởng xuất khẩu tháng 11"
+      },
+      "stats": []
+    },
+    {
+      "id": "chips",
+      "title": "CHIP DẪN DẮT",
+      "screenText": "CHIP DẪN DẮT",
+      "eyebrow": "HÀN QUỐC · SÁNG 01/12",
+      "headline": "CHIP DẪN DẮT",
+      "summary": "Số sơ bộ 1–20/11",
+      "voiceText": "Dữ liệu hải quan hai mươi ngày đầu tháng cho thấy xuất khẩu đạt hơn bảy mươi bảy tỷ đô la. Bán dẫn chiếm gần một nửa tổng kim ngạch. Khi báo cáo cả tháng được công bố, cần xem mức tăng có lan sang những ngành khác hay vẫn tập trung chủ yếu vào chip.",
+      "source": "customs · reuters-export",
+      "sourceIds": [
+        "customs",
+        "reuters-export"
+      ],
+      "visual": {
+        "kind": "spotlight",
+        "value": "77,4 tỷ USD",
+        "qualifier": "Xuất khẩu sơ bộ 1–20/11"
+      },
+      "stats": []
+    },
+    {
+      "id": "flows",
+      "title": "DÒNG VỐN NGOẠI",
+      "screenText": "DÒNG VỐN NGOẠI",
+      "eyebrow": "HÀN QUỐC · SÁNG 01/12",
+      "headline": "DÒNG VỐN NGOẠI",
+      "summary": "Phiên KRX 30/11",
+      "voiceText": "Trên thị trường chứng khoán, KOSPI đã tăng hơn sáu phần trăm trong phiên hôm qua, với khối ngoại mua ròng khoảng hai phẩy tám bảy nghìn tỷ won. Đà phục hồi này cho thấy tâm lý đã cải thiện, nhưng chưa đủ để kết luận xu hướng dài hạn.",
+      "source": "yonhap-close · aju-close",
+      "sourceIds": [
+        "yonhap-close",
+        "aju-close"
+      ],
+      "visual": {
+        "kind": "spotlight",
+        "value": "2,87 nghìn tỷ won",
+        "qualifier": "Mua ròng nước ngoài · KRX 30/11"
+      },
+      "stats": []
+    },
+    {
+      "id": "fund",
+      "title": "KẾ HOẠCH GÓP VỐN",
+      "screenText": "KẾ HOẠCH GÓP VỐN",
+      "eyebrow": "HÀN QUỐC · SÁNG 01/12",
+      "headline": "KẾ HOẠCH GÓP VỐN",
+      "summary": "Quỹ bình ổn · mốc 1/12",
+      "voiceText": "Một mốc khác trong hôm nay là kế hoạch góp vốn của các tổ chức tài chính cho quỹ bình ổn. Quy mô cam kết hiện tại là mười phẩy bảy sáu nghìn tỷ won. Góp vốn và mua cổ phiếu trên thị trường là hai bước khác nhau, nên chưa thể coi toàn bộ khoản này đã được giải ngân.",
+      "source": "money-fund · reuters-fund",
+      "sourceIds": [
+        "money-fund",
+        "reuters-fund"
+      ],
+      "visual": {
+        "kind": "generic"
+      },
+      "stats": []
+    },
+    {
+      "id": "outro",
+      "title": "BA TÍN HIỆU",
+      "screenText": "BA TÍN HIỆU",
+      "eyebrow": "HÀN QUỐC · SÁNG 01/12",
+      "headline": "BA TÍN HIỆU",
+      "summary": "Theo dõi sau cutoff 08:00",
+      "voiceText": "Vì vậy, hãy phân biệt sức mạnh xuất khẩu thực tế, sự trở lại của dòng vốn ngoại và tiến độ thực thi chính sách. Ba tín hiệu này sẽ giúp chúng ta hiểu rõ hơn chất lượng của đà phục hồi.",
+      "source": "reuters-export · yonhap-close · money-fund",
+      "sourceIds": [
+        "reuters-export",
+        "yonhap-close",
+        "money-fund"
+      ],
+      "visual": {
+        "kind": "closing",
+        "bullets": [
+          "Xuất khẩu cả tháng",
+          "Dòng vốn ngoại",
+          "Tiến độ góp vốn"
+        ]
+      },
+      "stats": []
+    }
+  ],
+  "caption": "9 giờ sáng nay, Hàn Quốc dự kiến công bố xuất khẩu tháng 11. Liệu bán dẫn tiếp tục dẫn dắt tăng trưởng? #KinhTeHanQuoc #KOSPI"
+}
