@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 2,
+  "id": "kci-2026-12-01-macro21",
+  "articleId": "KCI-20261201-MACRO21",
+  "stream": "MACRO",
+  "slot": "MACRO21",
+  "edition": "MACRO / MACRO21 — 01/12/2026 KST",
+  "format": "digest",
+  "dataAsOf": "2026-12-01T21:00:00+09:00",
+  "status": "REVIEW_REQUIRED",
+  "template": "KciNewsDaily",
+  "headline": "Xuất khẩu Hàn Quốc tăng gấp đôi: động lực bán dẫn và rủi ro tập trung",
+  "scriptTitle": "Xuất khẩu lập kỷ lục, triển vọng tăng trưởng Hàn Quốc",
+  "voiceProvider": "vieneu",
+  "voiceName": "Thùy Dung",
+  "voiceSpeed": 1,
+  "editingProfile": "KCI_EDIT_20261026_V1",
+  "metadata": {
+    "articleId": "KCI-20261201-MACRO21",
+    "stream": "MACRO",
+    "slot": "MACRO21",
+    "reviewOnly": true,
+    "newsroomStyle": "PERSONAL_FINANCIAL_NEWSROOM_V1",
+    "articlePath": "editorial/2026-12-01/macro21.md",
+    "eventKeys": [
+      "korea-november-exports-2026-12-01",
+      "korea-november-chip-exports-2026-12-01"
+    ]
+  },
+  "sourceDisclaimer": "Bản phục hồi cho edition 01/12; công bố ngày 01/12 trước cutoff, kiểm tra lại 02/12. Các kết quả tìm kiếm trích nội dung công bố của Bộ Công nghiệp và cổng Chính phủ đồng nhất với báo chí; mở toàn văn trả cache miss. Không sử dụng số liệu có xung đột, không coi triển vọng là kết quả chắc chắn.",
+  "sourceLedger": [
+    {
+      "id": "motir-trade",
+      "title": "Bộ Công nghiệp Hàn Quốc — số liệu xuất nhập khẩu tháng 11",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view",
+      "eventDate": "2026-12-01",
+      "checkedAt": "2026-12-02T00:21:00+09:00",
+      "kind": "primary",
+      "facts": [
+        "Xuất khẩu 121,64 tỷ USD, tăng 100,2% so với cùng kỳ; nhập khẩu 73,03 tỷ USD, tăng 42,4%; thặng dư 48,61 tỷ USD.",
+        "17 trong 20 nhóm hàng xuất khẩu chủ lực tăng."
+      ]
+    },
+    {
+      "id": "government-brief",
+      "title": "Cổng thông tin chính phủ Hàn Quốc — công bố xuất nhập khẩu",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791678&pWise=mSub&pWiseSub=C4",
+      "eventDate": "2026-12-01",
+      "checkedAt": "2026-12-02T00:21:00+09:00",
+      "kind": "primary",
+      "facts": [
+        "Công bố ngày 1/12 xác nhận xuất khẩu 121,64 tỷ USD và thặng dư 48,61 tỷ USD."
+      ]
+    },
+    {
+      "id": "reuters-trade",
+      "title": "Reuters — South Korea November exports double to record on chip boom",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/",
+      "eventDate": "2026-12-01",
+      "checkedAt": "2026-12-02T00:21:00+09:00",
+      "kind": "secondary",
+      "facts": [
+        "Xuất khẩu lập kỷ lục, nhu cầu chip AI là động lực chính."
+      ]
+    },
+    {
+      "id": "yonhap-chip",
+      "title": "Yonhap — S. Korea monthly exports hit US$121.6 bln in Nov. on record chip sales",
+      "url": "https://en.yna.co.kr/view/AEN20261201002800320?section=economy-finance%2Feconomy",
+      "eventDate": "2026-12-01",
+      "checkedAt": "2026-12-02T00:21:00+09:00",
+      "kind": "secondary",
+      "facts": [
+        "Xuất khẩu bán dẫn đạt 62,98 tỷ USD, tăng 265% so với cùng kỳ."
+      ]
+    }
+  ],
+  "hook": {
+    "spoken": "Xuất khẩu Hàn Quốc tháng mười một tăng gấp đôi. Nhưng điều đáng chú ý hơn là vai trò của ngành bán dẫn.",
+    "candidates": [
+      {
+        "style": "macro-contrast",
+        "text": "Xuất khẩu Hàn Quốc tháng mười một tăng gấp đôi. Nhưng điều đáng chú ý hơn là vai trò của ngành bán dẫn.",
+        "score": 48
+      },
+      {
+        "style": "trade-surplus",
+        "text": "Hàn Quốc ghi nhận thặng dư thương mại lớn, nhưng động lực tăng trưởng vẫn cần được nhìn kỹ.",
+        "score": 45
+      },
+      {
+        "style": "chip-cycle",
+        "text": "Nhu cầu chip AI đang thay đổi bức tranh xuất khẩu của Hàn Quốc như thế nào?",
+        "score": 44
+      }
+    ]
+  },
+  "cta": {
+    "type": "comment",
+    "question": "Theo mọi người, cần theo dõi tín hiệu nào để biết đà tăng trưởng xuất khẩu này có bền vững?",
+    "spoken": "Theo mọi người, cần theo dõi tín hiệu nào để biết đà tăng trưởng xuất khẩu này có bền vững? Cùng chia sẻ góc nhìn và theo dõi kênh nhé!",
+    "screenHeadline": "ĐÀ TĂNG CÓ BỀN VỮNG?",
+    "screenSubline": "Chia sẻ góc nhìn · Theo dõi kênh"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "eyebrow": "VĨ MÔ · 01/12/2026",
+      "headline": "XUẤT KHẨU TĂNG GẤP ĐÔI",
+      "summary": "Số liệu tháng 11 · công bố 01/12",
+      "voiceText": "Xuất khẩu Hàn Quốc tháng mười một tăng gấp đôi. Nhưng điều đáng chú ý hơn là vai trò của ngành bán dẫn. Theo Bộ Công nghiệp, kim ngạch xuất khẩu lập kỷ lục mới, đạt hơn một trăm hai mươi mốt tỷ đô la Mỹ.",
+      "source": "motir-trade · government-brief · reuters-trade",
+      "sourceIds": [
+        "motir-trade",
+        "government-brief",
+        "reuters-trade"
+      ],
+      "visual": {
+        "kind": "spotlight",
+        "value": "+100,2%",
+        "qualifier": "Xuất khẩu tháng 11 · so với cùng kỳ"
+      },
+      "stats": []
+    },
+    {
+      "id": "trade",
+      "eyebrow": "VĨ MÔ · 01/12/2026",
+      "headline": "THẶNG DƯ THƯƠNG MẠI",
+      "summary": "Xuất khẩu 121,64 tỷ USD · nhập khẩu 73,03 tỷ USD",
+      "voiceText": "Trong tháng mười một, nhập khẩu cũng tăng hơn bốn mươi hai phần trăm. Dù vậy, giá trị xuất khẩu cao hơn đáng kể, đưa thặng dư thương mại lên hơn bốn mươi tám tỷ đô la. Đây là tín hiệu tích cực đối với cán cân thương mại.",
+      "source": "motir-trade · government-brief",
+      "sourceIds": [
+        "motir-trade",
+        "government-brief"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "Xuất khẩu",
+            "value": 121.64,
+            "display": "121,64 tỷ USD"
+          },
+          {
+            "label": "Nhập khẩu",
+            "value": 73.03,
+            "display": "73,03 tỷ USD"
+          }
+        ]
+      },
+      "stats": []
+    },
+    {
+      "id": "chips",
+      "eyebrow": "VĨ MÔ · 01/12/2026",
+      "headline": "BÁN DẪN DẪN DẮT",
+      "summary": "Nhu cầu AI hỗ trợ xuất khẩu",
+      "voiceText": "Động lực nổi bật là bán dẫn. Theo Yonhap, xuất khẩu chip đạt gần sáu mươi ba tỷ đô la, tương đương hơn một nửa tổng kim ngạch xuất khẩu tháng. Reuters cũng ghi nhận nhu cầu chip phục vụ trí tuệ nhân tạo là yếu tố quan trọng.",
+      "source": "yonhap-chip · reuters-trade · motir-trade",
+      "sourceIds": [
+        "yonhap-chip",
+        "reuters-trade",
+        "motir-trade"
+      ],
+      "visual": {
+        "kind": "spotlight",
+        "value": "62,98 tỷ USD",
+        "qualifier": "Xuất khẩu bán dẫn · tháng 11/2026"
+      },
+      "stats": []
+    },
+    {
+      "id": "risks",
+      "eyebrow": "VĨ MÔ · 01/12/2026",
+      "headline": "CƠ HỘI VÀ RỦI RO",
+      "summary": "Theo dõi cả giá bán và sản lượng",
+      "voiceText": "Xuất khẩu mạnh có thể hỗ trợ tăng trưởng và thu nhập doanh nghiệp. Nhưng khi một ngành chiếm tỷ trọng lớn, nền kinh tế cũng nhạy cảm hơn với chu kỳ giá chip và đầu tư AI. Điều quan trọng là xem liệu tăng trưởng có lan sang những ngành khác hay không.",
+      "source": "motir-trade · yonhap-chip · reuters-trade",
+      "sourceIds": [
+        "motir-trade",
+        "yonhap-chip",
+        "reuters-trade"
+      ],
+      "visual": {
+        "kind": "generic"
+      },
+      "stats": []
+    },
+    {
+      "id": "outro",
+      "eyebrow": "VĨ MÔ · 01/12/2026",
+      "headline": "THEO DÕI CHU KỲ CHIP",
+      "summary": "Đánh giá độ bền của tăng trưởng",
+      "voiceText": "Thời gian tới, hãy chú ý sản lượng và giá chip, nhu cầu đầu tư AI, cùng diễn biến xuất khẩu ngoài bán dẫn. Một tháng lập kỷ lục là dữ kiện tích cực, nhưng chưa đủ để kết luận về cả chu kỳ kinh tế.",
+      "source": "motir-trade · reuters-trade",
+      "sourceIds": [
+        "motir-trade",
+        "reuters-trade"
+      ],
+      "visual": {
+        "kind": "closing",
+        "bullets": [
+          "Giá và sản lượng chip",
+          "Đầu tư AI",
+          "Xuất khẩu ngoài bán dẫn"
+        ]
+      },
+      "stats": []
+    }
+  ],
+  "voiceTestText": "Xuất khẩu Hàn Quốc tháng mười một tăng gấp đôi. Nhưng điều đáng chú ý hơn là vai trò của ngành bán dẫn.",
+  "caption": "Xuất khẩu Hàn Quốc tháng 11 tăng gấp đôi, bán dẫn chiếm hơn nửa kim ngạch. Đà tăng trưởng này có bền vững? #KinhTeHanQuoc #BanDan"
+}
