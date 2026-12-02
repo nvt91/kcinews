@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 2,
+  "id": "kci-2026-12-02-macro21",
+  "articleId": "KCI-20261202-MACRO21",
+  "stream": "MACRO",
+  "slot": "MACRO21",
+  "edition": "MACRO / MACRO21 — 02/12/2026 KST",
+  "format": "digest",
+  "dataAsOf": "2026-12-02T21:00:00+09:00",
+  "status": "REVIEW_REQUIRED",
+  "template": "KciNewsDaily",
+  "headline": "Lạm phát Hàn Quốc giảm tốc nhưng áp lực giá cơ bản vẫn tăng",
+  "voiceProvider": "vieneu",
+  "voiceName": "Thùy Dung",
+  "voiceSpeed": 1,
+  "editingProfile": "KCI_EDIT_20261026_V1",
+  "articlePath": "editorial/2026-12-02/macro21.md",
+  "eventKeys": [
+    "kr-cpi-nov-2026-12-02",
+    "kr-core-cpi-nov-2026-12-02"
+  ],
+  "metadata": {
+    "articleId": "KCI-20261202-MACRO21",
+    "stream": "MACRO",
+    "slot": "MACRO21",
+    "articlePath": "editorial/2026-12-02/macro21.md",
+    "eventKeys": [
+      "kr-cpi-nov-2026-12-02",
+      "kr-core-cpi-nov-2026-12-02"
+    ],
+    "reviewOnly": true,
+    "newsroomStyle": "PERSONAL_FINANCIAL_NEWSROOM_V1"
+  },
+  "sourceDisclaimer": "Nguồn chính thức được lập chỉ mục đầy đủ các số chính; mở bản desktop lỗi truy cập, đối chiếu Yonhap và Reuters. Không dùng dữ liệu phiên Mỹ 02/12 chưa đóng cửa.",
+  "sourceLedger": [
+    {
+      "id": "official-cpi",
+      "title": "국가데이터처 — 2026년 11월 소비자물가동향",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791854&pWise=mSub&pWiseSub=C4",
+      "eventDate": "2026-12-02",
+      "checkedAt": "2026-12-02T21:04:20+09:00",
+      "kind": "primary",
+      "facts": [
+        "CPI tháng 11 tăng 2,7% YoY, giảm 0,3% MoM; CPI loại thực phẩm và năng lượng tăng 2,9% YoY.",
+        "Chỉ số thực phẩm tươi giảm 7,4% YoY."
+      ]
+    },
+    {
+      "id": "yonhap-cpi",
+      "title": "Yonhap 02/12 08:46 — Consumer prices up 2.7 pct in Nov.",
+      "url": "https://en.yna.co.kr/view/AEN20261202001852320",
+      "eventDate": "2026-12-02",
+      "checkedAt": "2026-12-02T21:04:20+09:00",
+      "kind": "secondary",
+      "facts": [
+        "CPI tháng 10 tăng 2,8% YoY; tháng 11 giá nông lâm thủy sản giảm 2,4%, sản phẩm dầu mỏ tăng 11,1%, dịch vụ ăn uống tăng 3%."
+      ]
+    },
+    {
+      "id": "reuters-cpi",
+      "title": "Reuters 02/12 — South Korea November inflation softens",
+      "url": "https://uk.marketscreener.com/news/south-korea-november-inflation-softens-to-7-month-low-ce7851dcd989f325",
+      "eventDate": "2026-12-02",
+      "checkedAt": "2026-12-02T21:04:20+09:00",
+      "kind": "secondary",
+      "facts": [
+        "Core CPI tăng từ 2,8% lên 2,9% YoY; BOK cảnh báo áp lực chi phí và cầu vẫn tồn tại. Mục tiêu CPI trung hạn 2%."
+      ]
+    },
+    {
+      "id": "reuters-bok",
+      "title": "Reuters 26/11 — BOK raises base rate to 3.25%",
+      "url": "https://www.reuters.com/world/bok-raises-base-rate-by-25-bps-325-expected-2026-11-26/",
+      "eventDate": "2026-11-26",
+      "checkedAt": "2026-12-02T21:04:20+09:00",
+      "kind": "secondary",
+      "facts": [
+        "BOK tăng lãi suất 25 điểm cơ bản lên 3,25% ngày 26/11."
+      ]
+    }
+  ],
+  "hook": {
+    "spoken": "Lạm phát Hàn Quốc hạ nhiệt, nhưng áp lực giá cơ bản lại tăng.",
+    "candidates": [
+      {
+        "text": "Lạm phát Hàn Quốc hạ nhiệt, nhưng áp lực giá cơ bản lại tăng.",
+        "style": "contrast",
+        "score": 96
+      },
+      {
+        "text": "Vì sao lạm phát giảm mà Hàn Quốc vẫn khó hạ lãi suất?",
+        "style": "policy-question",
+        "score": 94
+      },
+      {
+        "text": "Hai chỉ số giá đang gửi tín hiệu khác nhau tới ngân hàng trung ương.",
+        "style": "two-signals",
+        "score": 92
+      }
+    ]
+  },
+  "cta": {
+    "type": "comment",
+    "question": "Theo bạn, nhóm chi phí nào đang gây áp lực lớn nhất lên sinh hoạt tại Hàn Quốc?",
+    "spoken": "Theo bạn, nhóm chi phí nào đang gây áp lực lớn nhất lên sinh hoạt tại Hàn Quốc? Mời bạn chia sẻ trải nghiệm và theo dõi kênh nhé!",
+    "screenHeadline": "CHI PHÍ NÀO ĐÁNG LO?",
+    "screenSubline": "Chia sẻ trải nghiệm · Theo dõi kênh"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "HAI TÍN HIỆU TRÁI CHIỀU",
+      "screenText": "HAI TÍN HIỆU TRÁI CHIỀU",
+      "eyebrow": "VĨ MÔ · 02/12/2026",
+      "headline": "HAI TÍN HIỆU TRÁI CHIỀU",
+      "summary": "CPI tháng 11 · so cùng kỳ",
+      "voiceText": "Lạm phát Hàn Quốc hạ nhiệt, nhưng áp lực giá cơ bản lại tăng. Số liệu công bố sáng nay cho thấy giá tiêu dùng tăng hai phẩy bảy phần trăm so với cùng kỳ, thấp hơn tháng trước. Trong khi đó, lạm phát loại trừ thực phẩm và năng lượng lên hai phẩy chín phần trăm.",
+      "source": "official-cpi · reuters-cpi",
+      "sourceIds": [
+        "official-cpi",
+        "reuters-cpi"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "CPI",
+            "value": 2.7,
+            "display": "2,7%"
+          },
+          {
+            "label": "CPI cơ bản",
+            "value": 2.9,
+            "display": "2,9%"
+          }
+        ]
+      },
+      "stats": []
+    },
+    {
+      "id": "basket",
+      "title": "GIÁ CẢ PHÂN HÓA",
+      "screenText": "GIÁ CẢ PHÂN HÓA",
+      "eyebrow": "VĨ MÔ · 02/12/2026",
+      "headline": "GIÁ CẢ PHÂN HÓA",
+      "summary": "Tháng 11 · so cùng kỳ",
+      "voiceText": "Vì sao lại có sự khác biệt này? Giá nông sản và các mặt hàng tươi sống giảm đã giúp kéo chỉ số chung xuống. Nhưng sản phẩm dầu mỏ vẫn tăng hơn mười một phần trăm, còn chi phí ăn uống bên ngoài tăng ba phần trăm. Mỗi gia đình có thể cảm nhận mức tăng giá khác nhau tùy cơ cấu chi tiêu.",
+      "source": "official-cpi · yonhap-cpi",
+      "sourceIds": [
+        "official-cpi",
+        "yonhap-cpi"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "Dầu mỏ",
+            "value": 11.1,
+            "display": "+11,1%"
+          },
+          {
+            "label": "Ăn uống ngoài",
+            "value": 3,
+            "display": "+3,0%"
+          }
+        ]
+      },
+      "stats": []
+    },
+    {
+      "id": "policy",
+      "title": "BÀI TOÁN LÃI SUẤT",
+      "screenText": "BÀI TOÁN LÃI SUẤT",
+      "eyebrow": "VĨ MÔ · 02/12/2026",
+      "headline": "BÀI TOÁN LÃI SUẤT",
+      "summary": "BOK · quyết định 26/11",
+      "voiceText": "Đây cũng là lý do cần nhìn xa hơn một con số lạm phát chung. Tuần trước, ngân hàng trung ương Hàn Quốc đã nâng lãi suất lên ba phẩy hai lăm phần trăm. Khi áp lực giá cơ bản còn cao hơn mục tiêu hai phần trăm, dư địa giảm lãi suất có thể bị hạn chế, ảnh hưởng tới chi phí vay của hộ gia đình và doanh nghiệp.",
+      "source": "reuters-cpi · reuters-bok",
+      "sourceIds": [
+        "reuters-cpi",
+        "reuters-bok"
+      ],
+      "visual": {
+        "kind": "rate",
+        "value": "3,25%",
+        "qualifier": "Lãi suất cơ bản BOK từ 26/11"
+      },
+      "stats": []
+    },
+    {
+      "id": "outro",
+      "title": "THEO DÕI ÁP LỰC GIÁ",
+      "screenText": "THEO DÕI ÁP LỰC GIÁ",
+      "eyebrow": "VĨ MÔ · 02/12/2026",
+      "headline": "THEO DÕI ÁP LỰC GIÁ",
+      "summary": "Không suy diễn quyết định tiếp theo",
+      "voiceText": "Trong những tháng tới, cần theo dõi giá dịch vụ, năng lượng và lạm phát cơ bản. Chỉ số chung giảm tốc là tín hiệu tích cực, nhưng chưa đủ để kết luận ngân hàng trung ương sẽ đổi hướng chính sách.",
+      "source": "official-cpi · reuters-cpi",
+      "sourceIds": [
+        "official-cpi",
+        "reuters-cpi"
+      ],
+      "visual": {
+        "kind": "closing",
+        "bullets": [
+          "Lạm phát cơ bản",
+          "Giá dịch vụ và năng lượng",
+          "Thông điệp BOK"
+        ]
+      },
+      "stats": []
+    }
+  ],
+  "caption": "Lạm phát Hàn Quốc giảm tốc, nhưng giá cơ bản vẫn tăng. Vì sao lãi suất chưa dễ hạ? #KinhTeHanQuoc #ViMo"
+}
