@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 2,
+  "id": "kci-2026-12-03-kr-close",
+  "articleId": "KCI-20261203-KR-CLOSE",
+  "stream": "KR_NEWS",
+  "slot": "KR_CLOSE",
+  "edition": "KR_NEWS / KR_CLOSE — 03/12/2026 KST",
+  "format": "digest",
+  "dataAsOf": "2026-12-03T17:00:00+09:00",
+  "status": "REVIEW_REQUIRED",
+  "template": "KciNewsDaily",
+  "headline": "KOSPI vượt 5.500 điểm khi khối ngoại và tổ chức cùng mua ròng",
+  "voiceProvider": "vieneu",
+  "voiceName": "Thùy Dung",
+  "voiceSpeed": 1,
+  "editingProfile": "KCI_EDIT_20261026_V1",
+  "articlePath": "editorial/2026-12-03/kr-close.md",
+  "eventKeys": [
+    "krx-close-2026-12-03",
+    "krx-flow-2026-12-03"
+  ],
+  "metadata": {
+    "articleId": "KCI-20261203-KR-CLOSE",
+    "stream": "KR_NEWS",
+    "slot": "KR_CLOSE",
+    "articlePath": "editorial/2026-12-03/kr-close.md",
+    "eventKeys": [
+      "krx-close-2026-12-03",
+      "krx-flow-2026-12-03"
+    ],
+    "reviewOnly": true,
+    "newsroomStyle": "PERSONAL_FINANCIAL_NEWSROOM_V1"
+  },
+  "sourceDisclaimer": "KRX portal không trả bảng trực tiếp; đối chiếu hai báo cáo dẫn KRX. Bỏ số tiền dòng vốn khác nhau theo thời điểm; chỉ phiên chính, không gộp NXT.",
+  "sourceLedger": [
+    {
+      "id": "yonhap",
+      "title": "Yonhap 03/12 16:20",
+      "url": "https://www.yna.co.kr/view/AKR20261203156000008",
+      "facts": [
+        "KOSPI 5518,27 +3,17%; KOSDAQ 756,13 +3,27%; khối ngoại và tổ chức mua ròng.",
+        "Samsung Electronics +2,81%; SK hynix +3,56%; máy móc +7,02%; xây dựng +6,31%."
+      ],
+      "eventDate": "2026-12-03",
+      "checkedAt": "2026-12-03T17:03:57+09:00",
+      "kind": "secondary"
+    },
+    {
+      "id": "etnews",
+      "title": "ETNews 03/12 16:02",
+      "url": "https://www.etnews.com/20261203000383",
+      "facts": [
+        "KRX: KOSPI 5518,27 +3,17%; KOSDAQ 756,13 +3,27%; ngoại và tổ chức mua ròng, cá nhân bán ròng."
+      ],
+      "eventDate": "2026-12-03",
+      "checkedAt": "2026-12-03T17:03:57+09:00",
+      "kind": "secondary"
+    },
+    {
+      "id": "newspim",
+      "title": "NewsPim 03/12 16:04",
+      "url": "https://www.newspim.com/news/view/20261203001118",
+      "facts": [
+        "KOSPI tăng sáu phiên liên tiếp, lấy lại mốc 5500."
+      ],
+      "eventDate": "2026-12-03",
+      "checkedAt": "2026-12-03T17:03:57+09:00",
+      "kind": "secondary"
+    }
+  ],
+  "hook": {
+    "spoken": "KOSPI vượt 5.500 điểm, lực mua đã lan rộng.",
+    "candidates": [
+      {
+        "text": "KOSPI vượt 5.500 điểm, lực mua đã lan rộng.",
+        "style": "market-breakout",
+        "score": 95
+      },
+      {
+        "text": "Điều gì giúp KOSPI tăng hơn ba phần trăm hôm nay?",
+        "style": "question",
+        "score": 92
+      },
+      {
+        "text": "Không chỉ bán dẫn, nhiều nhóm ngành cùng tăng mạnh.",
+        "style": "breadth",
+        "score": 90
+      }
+    ]
+  },
+  "cta": {
+    "type": "comment",
+    "question": "Bạn đang chú ý nhóm ngành nào sau phiên tăng hôm nay?",
+    "spoken": "Bạn đang chú ý nhóm ngành nào sau phiên tăng hôm nay? Chia sẻ cùng mình ở phần bình luận nhé!",
+    "screenHeadline": "BẠN CHÚ Ý NGÀNH NÀO?",
+    "screenSubline": "Chia sẻ góc nhìn của bạn"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "headline": "KOSPI VƯỢT 5.500",
+      "title": "KOSPI VƯỢT 5.500",
+      "screenText": "KOSPI VƯỢT 5.500",
+      "summary": "Phiên chính KRX",
+      "voiceText": "KOSPI vượt 5.500 điểm, lực mua đã lan rộng. Thị trường Hàn Quốc vừa kết thúc một phiên giao dịch rất tích cực. KOSPI tăng ba phẩy mười bảy phần trăm, đóng cửa tại năm nghìn năm trăm mười tám phẩy hai bảy điểm. Đây là phiên tăng thứ sáu liên tiếp. KOSDAQ cũng tăng hơn ba phần trăm.",
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "KOSPI",
+            "value": 3.17,
+            "display": "+3,17%"
+          },
+          {
+            "label": "KOSDAQ",
+            "value": 3.27,
+            "display": "+3,27%"
+          }
+        ]
+      },
+      "sourceIds": [
+        "yonhap",
+        "etnews"
+      ],
+      "source": "yonhap · etnews",
+      "eyebrow": "TIN HÀN · 03/12/2026",
+      "stats": []
+    },
+    {
+      "id": "flow",
+      "headline": "DÒNG TIỀN ĐỒNG THUẬN",
+      "title": "DÒNG TIỀN ĐỒNG THUẬN",
+      "screenText": "DÒNG TIỀN ĐỒNG THUẬN",
+      "summary": "Ngoại và tổ chức mua ròng",
+      "voiceText": "Điều đáng chú ý hôm nay là cả khối ngoại và nhà đầu tư tổ chức đều mua ròng trên hai thị trường. Trong khi đó, nhà đầu tư cá nhân bán ròng. Sự đồng thuận của hai nhóm mua là một điểm khác biệt so với phiên hôm qua, khi tổ chức còn bán ròng trên KOSPI.",
+      "visual": {
+        "kind": "generic"
+      },
+      "sourceIds": [
+        "yonhap",
+        "etnews"
+      ],
+      "source": "yonhap · etnews",
+      "eyebrow": "TIN HÀN · 03/12/2026",
+      "stats": []
+    },
+    {
+      "id": "sectors",
+      "headline": "KHÔNG CHỈ BÁN DẪN",
+      "title": "KHÔNG CHỈ BÁN DẪN",
+      "screenText": "KHÔNG CHỈ BÁN DẪN",
+      "summary": "Mức tăng trong phiên",
+      "voiceText": "Samsung Electronics tăng hai phẩy tám mốt phần trăm, còn SK hynix tăng ba phẩy năm sáu phần trăm. Nhưng sức mạnh hôm nay không chỉ nằm ở hai cổ phiếu này. Nhóm máy móc thiết bị tăng hơn bảy phần trăm, còn xây dựng tăng hơn sáu phần trăm. Điều đó cho thấy đà tăng đã lan sang một số ngành khác.",
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "Samsung",
+            "value": 2.81,
+            "display": "+2,81%"
+          },
+          {
+            "label": "SK hynix",
+            "value": 3.56,
+            "display": "+3,56%"
+          },
+          {
+            "label": "Máy móc",
+            "value": 7.02,
+            "display": "+7,02%"
+          },
+          {
+            "label": "Xây dựng",
+            "value": 6.31,
+            "display": "+6,31%"
+          }
+        ]
+      },
+      "sourceIds": [
+        "yonhap"
+      ],
+      "source": "yonhap",
+      "eyebrow": "TIN HÀN · 03/12/2026",
+      "stats": []
+    },
+    {
+      "id": "outro",
+      "headline": "THEO DÕI DÒNG TIỀN",
+      "title": "THEO DÕI DÒNG TIỀN",
+      "screenText": "THEO DÕI DÒNG TIỀN",
+      "summary": "Sau sáu phiên tăng",
+      "voiceText": "Sau chuỗi tăng liên tiếp, điều đáng theo dõi là lực mua có được duy trì hay không, và liệu những nhóm ngành vừa phục hồi có tiếp tục thu hút dòng tiền. Một phiên tăng mạnh chưa đủ để khẳng định thị trường sẽ duy trì đà tăng trong những phiên tới.",
+      "visual": {
+        "kind": "closing",
+        "bullets": [
+          "Dòng vốn ngoại",
+          "Lực mua tổ chức",
+          "Sức mạnh các ngành"
+        ]
+      },
+      "sourceIds": [
+        "yonhap",
+        "etnews"
+      ],
+      "source": "yonhap · etnews",
+      "eyebrow": "TIN HÀN · 03/12/2026",
+      "stats": []
+    }
+  ],
+  "caption": "KOSPI vượt 5.500 điểm! Khối ngoại và tổ chức cùng mua ròng, nhiều nhóm ngành tăng mạnh. Bạn đang chú ý ngành nào? #KOSPI #ChungKhoanHanQuoc"
+}
