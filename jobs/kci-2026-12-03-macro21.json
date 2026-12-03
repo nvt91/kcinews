@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 2,
+  "id": "kci-2026-12-03-macro21",
+  "articleId": "KCI-20261203-MACRO21",
+  "stream": "MACRO",
+  "slot": "MACRO21",
+  "edition": "MACRO / MACRO21 — 03/12/2026 KST",
+  "format": "digest",
+  "dataAsOf": "2026-12-03T21:00:00+09:00",
+  "status": "REVIEW_REQUIRED",
+  "template": "KciNewsDaily",
+  "headline": "Tài sản hộ gia đình Hàn Quốc tăng nhưng sức mua chưa theo kịp",
+  "voiceProvider": "vieneu",
+  "voiceName": "Thùy Dung",
+  "voiceSpeed": 1,
+  "editingProfile": "KCI_EDIT_20261026_V1",
+  "articlePath": "editorial/2026-12-03/macro21.md",
+  "eventKeys": [
+    "kr-household-finance-welfare-survey-2026-12-03"
+  ],
+  "metadata": {
+    "articleId": "KCI-20261203-MACRO21",
+    "stream": "MACRO",
+    "slot": "MACRO21",
+    "articlePath": "editorial/2026-12-03/macro21.md",
+    "eventKeys": [
+      "kr-household-finance-welfare-survey-2026-12-03"
+    ],
+    "reviewOnly": true,
+    "newsroomStyle": "PERSONAL_FINANCIAL_NEWSROOM_V1"
+  },
+  "sourceDisclaimer": "Khảo sát công bố 03/12, tài sản và nợ tại 31/03/2026, thu nhập năm 2025; không phải dữ liệu tháng 12. So sánh tốc độ tăng ở hai kỳ khác nhau, không suy diễn quan hệ nhân quả.",
+  "sourceLedger": [
+    {
+      "id": "bok",
+      "title": "BOK — 2026 household finance and welfare survey",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?depth=201150&menuNo=201264&nttId=11067396&oldMenuNo=200761&pageIndex=1&pageUnit=10&programType=newsData",
+      "kind": "primary",
+      "facts": [
+        "Tài sản bình quân 594,78 triệu KRW (+4,9%), nợ 96,79 triệu (+1,5%) tại 31/3/2026; thu nhập đo trong năm 2025."
+      ],
+      "eventDate": "2026-12-03",
+      "checkedAt": "2026-12-03T21:00:53+09:00"
+    },
+    {
+      "id": "data",
+      "title": "국가데이터처 — 2026년 가계금융복지조사 결과",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792146&pWise=mSub&pWiseSub=C4",
+      "kind": "primary",
+      "facts": [
+        "Tài sản ròng 497,99 triệu KRW; thu nhập 2025 75,87 triệu (+2,1%), thu nhập khả dụng 61,52 triệu."
+      ],
+      "eventDate": "2026-12-03",
+      "checkedAt": "2026-12-03T21:00:53+09:00"
+    },
+    {
+      "id": "yonhap",
+      "title": "Yonhap — Household finance survey 03/12 12:00",
+      "url": "https://en.yna.co.kr/view/AEN20261203003700320",
+      "kind": "secondary",
+      "facts": [
+        "Tài sản ròng tăng 5,6%; thu nhập khả dụng tăng 2%; 56,4% hộ có tài sản ròng dưới 300 triệu KRW."
+      ],
+      "eventDate": "2026-12-03",
+      "checkedAt": "2026-12-03T21:00:53+09:00"
+    },
+    {
+      "id": "yonhap-kr",
+      "title": "Yonhap — Wealth inequality 03/12 12:00",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261203080800002",
+      "kind": "secondary",
+      "facts": [
+        "64,3% hộ có nợ tài chính thấy trả gốc lãi là gánh nặng; 4,3% dự kiến không thể trả nợ, tăng 0,5 điểm phần trăm."
+      ],
+      "eventDate": "2026-12-03",
+      "checkedAt": "2026-12-03T21:00:53+09:00"
+    }
+  ],
+  "hook": {
+    "spoken": "Tài sản tăng, nhưng tiền tiêu chưa tăng tương ứng.",
+    "candidates": [
+      {
+        "text": "Tài sản tăng, nhưng tiền tiêu chưa tăng tương ứng.",
+        "style": "contrast",
+        "score": 94
+      },
+      {
+        "text": "Vì sao tài sản tăng mà nhiều gia đình vẫn chịu áp lực chi tiêu?",
+        "style": "question",
+        "score": 92
+      },
+      {
+        "text": "Gần năm trăm triệu won tài sản ròng bình quân nói lên điều gì?",
+        "style": "data-question",
+        "score": 90
+      }
+    ]
+  },
+  "cta": {
+    "type": "comment",
+    "question": "Bạn thấy thu nhập hay chi phí trả nợ ảnh hưởng nhiều hơn đến chi tiêu?",
+    "spoken": "Bạn thấy thu nhập hay chi phí trả nợ ảnh hưởng nhiều hơn đến chi tiêu? Chia sẻ cùng mình nhé!",
+    "screenHeadline": "ĐIỀU GÌ ẢNH HƯỞNG CHI TIÊU?",
+    "screenSubline": "Chia sẻ góc nhìn của bạn"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "GIÀU HƠN TRÊN GIẤY",
+      "screenText": "GIÀU HƠN TRÊN GIẤY",
+      "headline": "GIÀU HƠN TRÊN GIẤY",
+      "summary": "Khảo sát công bố 03/12",
+      "voiceText": "Tài sản tăng, nhưng tiền tiêu chưa tăng tương ứng. Khảo sát mới công bố hôm nay cho thấy tài sản ròng bình quân mỗi hộ gia đình Hàn Quốc đạt gần năm trăm triệu won vào cuối tháng ba, tăng năm phẩy sáu phần trăm so với một năm trước.",
+      "sourceIds": [
+        "bok",
+        "data",
+        "yonhap"
+      ],
+      "source": "bok · data · yonhap",
+      "eyebrow": "VĨ MÔ · 03/12/2026",
+      "stats": [],
+      "visual": {
+        "kind": "spotlight",
+        "value": "497,99 triệu ₩",
+        "qualifier": "Tài sản ròng bình quân · 31/03/2026"
+      }
+    },
+    {
+      "id": "income",
+      "title": "TÀI SẢN KHÁC THU NHẬP",
+      "screenText": "TÀI SẢN KHÁC THU NHẬP",
+      "headline": "TÀI SẢN KHÁC THU NHẬP",
+      "summary": "Hai kỳ thống kê khác nhau",
+      "voiceText": "Nhưng thu nhập khả dụng bình quân trong năm hai nghìn không trăm hai mươi lăm chỉ tăng hai phần trăm. Tài sản có thể tăng giá mà tiền thực tế dùng để chi tiêu không tăng tương ứng. Hơn một nửa số hộ vẫn có tài sản ròng dưới ba trăm triệu won.",
+      "sourceIds": [
+        "data",
+        "yonhap"
+      ],
+      "source": "data · yonhap",
+      "eyebrow": "VĨ MÔ · 03/12/2026",
+      "stats": [],
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "Tài sản ròng · 3/2026",
+            "value": 5.6,
+            "display": "+5,6%"
+          },
+          {
+            "label": "Thu nhập khả dụng · 2025",
+            "value": 2,
+            "display": "+2,0%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "debt",
+      "title": "ÁP LỰC TRẢ NỢ",
+      "screenText": "ÁP LỰC TRẢ NỢ",
+      "headline": "ÁP LỰC TRẢ NỢ",
+      "summary": "Hộ có nợ tài chính",
+      "voiceText": "Trong nhóm hộ có nợ tài chính, hơn sáu mươi bốn phần trăm cho biết việc trả gốc và lãi là gánh nặng. Nếu chi phí vay duy trì ở mức cao, những gia đình này có thể phải hạn chế chi tiêu, dù giá trị tài sản của họ tăng.",
+      "sourceIds": [
+        "yonhap-kr"
+      ],
+      "source": "yonhap-kr",
+      "eyebrow": "VĨ MÔ · 03/12/2026",
+      "stats": [],
+      "visual": {
+        "kind": "spotlight",
+        "value": "64,3%",
+        "qualifier": "Hộ có nợ tài chính thấy áp lực trả gốc và lãi"
+      }
+    },
+    {
+      "id": "outro",
+      "title": "SỨC MUA THỰC TẾ",
+      "screenText": "SỨC MUA THỰC TẾ",
+      "headline": "SỨC MUA THỰC TẾ",
+      "summary": "Kênh tác động đến tiêu dùng",
+      "voiceText": "Vì vậy, khi đánh giá triển vọng tiêu dùng Hàn Quốc, cần nhìn cả thu nhập khả dụng và khả năng trả nợ, chứ không chỉ nhìn giá nhà hay tài sản. Khảo sát này không phải số liệu tài sản tháng mười hai.",
+      "sourceIds": [
+        "bok",
+        "data",
+        "yonhap-kr"
+      ],
+      "source": "bok · data · yonhap-kr",
+      "eyebrow": "VĨ MÔ · 03/12/2026",
+      "stats": [],
+      "visual": {
+        "kind": "closing",
+        "bullets": [
+          "Thu nhập khả dụng",
+          "Chi phí trả nợ",
+          "Sức mua hộ gia đình"
+        ]
+      }
+    }
+  ],
+  "caption": "Tài sản hộ gia đình Hàn Quốc tăng, nhưng thu nhập khả dụng tăng chậm hơn. Điều này có ý nghĩa gì với sức mua? #KinhTeHanQuoc #ViMo"
+}
