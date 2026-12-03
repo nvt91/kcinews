@@ -11,6 +11,8 @@ on:
       - 'scripts/export-kci-script.mjs'
       - 'scripts/check-editorial-variety.mjs'
       - 'scripts/test-editorial-variety.mjs'
+      - 'scripts/kci-auto-handoff.mjs'
+      - 'scripts/test-kci-auto-handoff.mjs'
       - '.github/workflows/kci-job-preflight.yml'
   pull_request:
     paths:
@@ -21,6 +23,8 @@ on:
       - 'scripts/export-kci-script.mjs'
       - 'scripts/check-editorial-variety.mjs'
       - 'scripts/test-editorial-variety.mjs'
+      - 'scripts/kci-auto-handoff.mjs'
+      - 'scripts/test-kci-auto-handoff.mjs'
       - '.github/workflows/kci-job-preflight.yml'
   workflow_dispatch:
     inputs:
@@ -36,6 +40,8 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 6
+    outputs:
+      candidates: ${{ steps.auto-candidates.outputs.candidates }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,6 +55,8 @@ jobs:
         run: node scripts/test-kci-editorial.mjs
       - name: Run editorial variety advisor tests (no TTS)
         run: node scripts/test-editorial-variety.mjs
+      - name: Test automatic handoff guard (offline; no TTS)
+        run: node scripts/test-kci-auto-handoff.mjs
       - name: Validate the selected or changed production jobs BEFORE a paid video issue
         shell: bash
         env:
@@ -92,3 +100,26 @@ jobs:
           echo "Validated $checked changed schemaVersion 2 jobs without voice synthesis."
           if [[ "$checked" -eq 0 ]]; then echo "::notice::NO_PRODUCTION_JOB_VALIDATED: this CI success is not authorization for a paid video issue."; fi
           echo 'PRODUCER GATE: open no [KCI VIDEO] issue unless this exact commit/job preflight completes SUCCESS (warnings are allowed).'
+
+      - name: Select only newly added current-day review jobs after exact validation
+        id: auto-candidates
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          BASE_SHA: ${{ github.event.before }}
+        run: node scripts/kci-auto-handoff.mjs collect "$BASE_SHA"
+
+  dispatch-verified:
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.validate.outputs.candidates != '' && needs.validate.outputs.candidates != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dispatch exact verified blobs for private review only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KCI_CANDIDATES: ${{ needs.validate.outputs.candidates }}
+        run: node scripts/kci-auto-handoff.mjs dispatch

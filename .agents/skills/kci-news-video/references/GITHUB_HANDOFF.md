@@ -1,3 +1,11 @@
+# UPDATE 03/12/2026 — GitHub auto handoff (after verified merge)
+
+This section supersedes the old mandatory manual issue step for newly added, current-KST-day canonical production jobs. Producer must still verify sources, edition, anti-duplication and the KR_MID gate; then commit the complete schema v2 job to main, read back blob, and record real evidence. Set exact articleId, stream/slot (also metadata), reviewOnly:true, REVIEW_REQUIRED, VieNeu Thùy Dung 1x. No historical/backdated jobs, edited existing jobs, demo or PR jobs automatically render. The preflight workflow validates the exact newly added blob, then dispatches KCI News Video on main. Do NOT open another [KCI VIDEO] issue for an eligible auto job. Render revalidates and compares blob, acquires a persistent [KCI AUTO CLAIM] issue before TTS; same-job renders serialize and any prior matching owner issue or claim prevents duplicate synthesis. A duplicate skip is NOT an MP4 success. An existing failed claim requires explicit owner-authorized recovery after confirming no MP4; no automatic retries or deletion of claims. Manual preflight remains validation only; existing historical jobs are not replayed by merging workflow changes.
+
+Watch: FIRST query repo actions/runs and artifacts, including workflow_dispatch auto runs and [KCI AUTO CLAIM] issues (not just [KCI VIDEO] issues). Download actual MP4 for new successful run, QC and deliver directly with caption under 50 words when supported, then Sheet readback; no false marker or approval. Private Telegram review delivery unchanged; never public video publishing. Record candidate/dispatch/claim/run/artifact independently, do not equate preflight or a duplicate-skip run with completion. If dispatch fails, report exact run and error, do not make another job or issue automatically. This change removes a downstream dependency, not the need for ChatGPT to actually research and commit the job.
+
+---
+
 # KCI — GITHUB HANDOFF FIRST (27/11/2026)
 
 Owner-approved operational repair. Applies to every new KR_AM, KR_CLOSE, eligible KR_MID, MACRO21 and GLOBAL_US/US_AM episode. Keep existing clocks, quotas, credentials, voice, source verification, personal newsroom style and review authority. This document changes the order of work, not the publication permission. Read before producing every scheduled video.

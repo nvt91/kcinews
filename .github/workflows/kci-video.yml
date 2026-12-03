@@ -26,6 +26,11 @@ on:
         options:
           - vieneu
           - vbee
+      auto_expected_blob:
+        description: "Internal preflight-verified blob; blank for owner manual runs"
+        type: string
+        required: false
+        default: ''
   pull_request:
     paths:
       - 'src/**'
@@ -42,10 +47,6 @@ on:
 
 permissions:
   contents: read
-
-concurrency:
-  group: kci-render-${{ github.event.issue.number || github.ref }}
-  cancel-in-progress: false
 
 jobs:
   check:
@@ -64,6 +65,7 @@ jobs:
       - run: node scripts/validate-kci-job.mjs jobs/kci-schema-v2-example.json
       - run: node --check scripts/vbee.mjs
       - run: node --check scripts/run-job.mjs
+      - run: node scripts/test-kci-auto-handoff.mjs
       - run: node scripts/test-vbee-adapter.mjs
       - run: node --check workers/vbee-callback.mjs
       - run: node scripts/test-vbee-callback.mjs
@@ -92,7 +94,7 @@ jobs:
             out/kci-daily-*.png
           retention-days: 7
           if-no-files-found: error
-  render:
+  select:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       (github.event_name == 'issues' &&
@@ -100,12 +102,28 @@ jobs:
        (startsWith(github.event.issue.title, '[KCI VOICE TEST]') ||
         startsWith(github.event.issue.title, '[KCI VIDEO]')))
     runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      job: ${{ steps.selected.outputs.job }}
+    steps:
+      - id: selected
+        env:
+          REQUESTED_JOB: ${{ inputs.job }}
+        run: |
+          node -e 'const fs=require("node:fs");const e=JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH,"utf8"));const j=process.env.GITHUB_EVENT_NAME==="issues"?JSON.parse(e.issue.body||"{}").job:process.env.REQUESTED_JOB;if(!/^jobs\/[a-z0-9-]+\.json$/.test(j||""))throw Error("Invalid job");fs.appendFileSync(process.env.GITHUB_OUTPUT,"job="+j+"\n");'
+  render:
+    needs: select
+    concurrency:
+      group: kci-render-job-${{ needs.select.outputs.job }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
     timeout-minutes: 55
     permissions:
       contents: read
       issues: write
     env:
-      KCI_JOB: ${{ inputs.job }}
+      KCI_JOB: ${{ needs.select.outputs.job }}
+      KCI_AUTO_EXPECTED_BLOB: ${{ inputs.auto_expected_blob }}
       KCI_MODE: ${{ inputs.mode }}
       KCI_TTS_PROVIDER: ${{ inputs.tts_provider || 'vieneu' }}
       KCI_VIENEU_PYTHON: .venv-vieneu/bin/python
@@ -151,21 +169,30 @@ jobs:
             exit 1
           fi
           rm -f out/failure-reason.txt
+      - name: Claim exact article once before voice or render
+        id: claim
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KCI_ISSUE: ${{ github.event.issue.number }}
+          KCI_IS_VIDEO: ${{ (github.event_name == 'issues' && startsWith(github.event.issue.title, '[KCI VIDEO]')) || inputs.mode == 'video' }}
+        run: node scripts/kci-auto-handoff.mjs claim
       - name: Install dependencies after successful editorial validation
+        if: steps.claim.outputs.proceed == 'true'
         run: npm ci
       - name: Install FFmpeg and ffprobe after successful editorial validation
+        if: steps.claim.outputs.proceed == 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
           command -v ffprobe
           command -v ffmpeg
       - name: Prepare Python for VieNeu CPU voice
-        if: env.KCI_TTS_PROVIDER == 'vieneu' && (github.event_name == 'issues' || inputs.mode == 'video' || inputs.mode == 'voice-test')
+        if: steps.claim.outputs.proceed == 'true' && env.KCI_TTS_PROVIDER == 'vieneu' && (github.event_name == 'issues' || inputs.mode == 'video' || inputs.mode == 'voice-test')
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - name: Install pinned VieNeu TTS backend
-        if: env.KCI_TTS_PROVIDER == 'vieneu' && (github.event_name == 'issues' || inputs.mode == 'video' || inputs.mode == 'voice-test')
+        if: steps.claim.outputs.proceed == 'true' && env.KCI_TTS_PROVIDER == 'vieneu' && (github.event_name == 'issues' || inputs.mode == 'video' || inputs.mode == 'voice-test')
         timeout-minutes: 12
         run: |
           python -m venv .venv-vieneu
@@ -174,24 +201,27 @@ jobs:
       # scripts/vbee.mjs. The callback Worker is telemetry, not the output source.
       # Do not block an otherwise valid paid render solely on its health GET.
       - name: Check Cloudflare callback Worker (advisory; Vbee polling remains required)
-        if: env.KCI_TTS_PROVIDER == 'vbee'
+        if: steps.claim.outputs.proceed == 'true' && env.KCI_TTS_PROVIDER == 'vbee'
         continue-on-error: true
         run: node scripts/check-worker.mjs
       # 17/11/2026 step 1: per-word caption timing measured on the real Vbee audio.
       # Optional and non-blocking: if this fails, run-job.mjs keeps proportional captions.
       - name: Cache Whisper model for word timing
+        if: steps.claim.outputs.proceed == 'true'
         continue-on-error: true
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
           key: kci-whisper-small-v1
       - name: Install word-timing aligner (optional, CPU only, no torch)
+        if: steps.claim.outputs.proceed == 'true'
         continue-on-error: true
         timeout-minutes: 6
         run: |
           python3 -m pip install --quiet --user 'faster-whisper==1.2.1' numpy
           python3 -c 'import faster_whisper; print("faster-whisper ready")'
       - name: Produce preview, Vbee test, or MP4
+        if: steps.claim.outputs.proceed == 'true'
         shell: bash
         run: |
           set -o pipefail
@@ -202,7 +232,7 @@ jobs:
       - name: Preserve audio and review artifacts even if a later render step fails
         id: upload-review
         uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.claim.outputs.proceed != 'false'
         with:
           name: kci-${{ github.run_id }}
           path: |
@@ -212,12 +242,12 @@ jobs:
           retention-days: 7
 
       - name: Notify when render finishes (review only, no publish)
-        if: always()
+        if: always() && steps.claim.outputs.proceed != 'false'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-          KCI_EVENT_NAME: ${{ github.event_name }}
-          KCI_ISSUE: ${{ github.event.issue.number }}
+          KCI_EVENT_NAME: ${{ steps.claim.outputs.issue != '' && 'issues' || github.event_name }}
+          KCI_ISSUE: ${{ steps.claim.outputs.issue || github.event.issue.number }}
           KCI_REPO: ${{ github.repository }}
           KCI_RUN_ID: ${{ github.run_id }}
           KCI_RUN_ATTEMPT: ${{ github.run_attempt }}
@@ -234,7 +264,7 @@ jobs:
       - name: Deliver to owner's Telegram (review copy, not a publication)
         # Owner request 27/11/2026 (latest): videos go ONLY to the owner's private
         # Telegram chat; the public channel carries text news only.
-        if: always()
+        if: always() && steps.claim.outputs.proceed != 'false'
         continue-on-error: true
         timeout-minutes: 12
         env:

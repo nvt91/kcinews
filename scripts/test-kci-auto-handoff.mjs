@@ -1,0 +1,14 @@
+import assert from "node:assert/strict";
+import {eligible,productionIdentity,matchingIssues,kstDay} from "./kci-auto-handoff.mjs";
+const file="jobs/kci-2026-12-03-kr-am.json";
+const job={schemaVersion:2,id:"kci-2026-12-03-kr-am",articleId:"KCI-20261203-KR-AM",stream:"KR_NEWS",slot:"KR_AM",status:"REVIEW_REQUIRED",template:"KciNewsDaily",dataAsOf:"2026-12-03T08:00:00+09:00",voiceProvider:"vieneu",voiceName:"Thùy Dung",voiceSpeed:1,metadata:{articleId:"KCI-20261203-KR-AM",stream:"KR_NEWS",slot:"KR_AM",reviewOnly:true}};
+assert.equal(kstDay(new Date("2026-12-02T15:01:00Z")),"2026-12-03");
+assert.equal(eligible(file,job,"2026-12-03").articleId,job.articleId);
+assert.equal(eligible(file,job,"2026-12-04"),null);
+assert.equal(eligible(file,{...job,voiceProvider:"vbee"},"2026-12-03"),null);
+assert.equal(eligible(file,{...job,metadata:{...job.metadata,reviewOnly:false}},"2026-12-03"),null);
+assert.equal(productionIdentity(file,{...job,articleId:"bad"}),null);
+assert.equal(eligible("jobs/kci-schema-v2-example.json",job,"2026-12-03"),null);
+const issues=[{number:1,title:"[KCI VIDEO] old",body:JSON.stringify({job:file}),state:"closed"},{number:2,title:"[KCI AUTO CLAIM] "+job.articleId,body:"broken"},{number:3,title:"[KCI VIDEO] different",body:'{"job":"jobs/other.json"}'},{number:4,title:"[KCI VIDEO] PR",body:JSON.stringify({job:file}),pull_request:{}}];
+assert.deepEqual(matchingIssues(issues,file,job.articleId).map(i=>i.number),[1,2]);
+console.log("KCI auto handoff eligibility and persistent duplicate guard tests passed");
