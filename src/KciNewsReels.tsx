@@ -1,7 +1,7 @@
 import React from "react";
 import {AbsoluteFill, Audio, Easing, interpolate, Sequence, staticFile, useCurrentFrame} from "remotion";
 import type {KciCta, KciVideoProps, KciVisual, RenderScene} from "./KciNews";
-import {CountUp, KeywordCaption, SceneWipe, TrendArrow} from "./kciMotion";
+import {CountUp, KeywordCaption, TrendArrow} from "./kciMotion";
 
 /** Owner's 24 October revision: use the full middle width, not a narrow card.
  * Top/bottom clearance stays; only lower overlays reserve the right action rail.
@@ -122,7 +122,6 @@ const Scene:React.FC<{scene:RenderScene;edition:string;index:number;count:number
       <div data-kci-safe="disclaimer" style={{...zone(1400,25,true),fontSize:19,lineHeight:1.2,color:P.muted}}>Thông tin tham khảo · Không phải khuyến nghị đầu tư cá nhân.</div>
       {preview&&<div data-kci-safe="preview" style={{...zone(1189,24,true),fontSize:18,fontWeight:900,color:P.red,textAlign:"right"}}>SILENT PREVIEW · CHƯA CÓ VOICE</div>}
     </AbsoluteFill>
-    <SceneWipe frame={f} color={color}/>
     {scene.audioFile&&<Audio src={staticFile(scene.audioFile)}/>}
   </AbsoluteFill>;
 };
