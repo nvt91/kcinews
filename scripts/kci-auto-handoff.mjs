@@ -70,7 +70,7 @@ function main() {
     const currentIssue=process.env.KCI_ISSUE || "";
     const isVideo=process.env.KCI_IS_VIDEO==="true";
     const output=(proceed,issue="")=>fs.appendFileSync(process.env.GITHUB_OUTPUT,"proceed="+proceed+"\nissue="+issue+"\n");
-    if(auto && (!isVideo || isIssue || !eligible(file,job,kstDay()) || git("hash-object",file)!==process.env.KCI_AUTO_EXPECTED_BLOB))
+    if(auto && (!isVideo || isIssue || process.env.GITHUB_REF !== "refs/heads/main" || process.env.KCI_TTS_PROVIDER !== "vieneu" || !eligible(file,job,kstDay()) || git("hash-object",file)!==process.env.KCI_AUTO_EXPECTED_BLOB))
       throw new Error("Automatic job no longer matches exact preflight/current-day voice policy");
     if(!isVideo || !identity) {if(auto) throw new Error("Invalid automatic job");output(true);return;}
     const repo=process.env.GITHUB_REPOSITORY;
