@@ -1,3 +1,5 @@
+> Update 08/12/2026: for new scripts, use [FINANCIAL_NEWSROOM_V2.md](FINANCIAL_NEWSROOM_V2.md) as the controlling editorial style; preserve prior facts/source/voice and safety rules. Historical scripts stay unchanged.
+
 # KCI — Định dạng kịch bản thân thiện (owner duyệt 17/11/2026)
 
 Áp dụng cho MỌI stream (KR_AM, KR_MID, KR_CLOSE, MACRO21, GLOBAL_US/US_AM). Đây là dạng kịch bản gửi anh duyệt và là giọng văn cho `voiceText`. Quy định này thay thế các hướng dẫn giọng văn cũ hơn nếu có mâu thuẫn.
