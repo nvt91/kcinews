@@ -98,7 +98,7 @@ async function telegram(method, token, form) {
     method: "POST", body: form, signal: AbortSignal.timeout(180000),
   });
   const body = await response.json().catch(() => ({}));
-  if (!response.ok || body.ok === false) {
+  if (!response.ok || body.ok !== true) {
     throw new Error(`Telegram ${method} failed: HTTP ${response.status} ${String(body.description || "").slice(0, 120)}`);
   }
   return body;
@@ -111,6 +111,7 @@ async function main() {
     console.log("Telegram delivery skipped: TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID secrets not set.");
     return;
   }
+  if (!/^\d+$/.test(chatId)) throw new Error("Review destination must be a private numeric Telegram chat");
   const mode = process.env.KCI_MODE_RESOLVED || "";
   const result = process.env.KCI_RESULT || "";
   const jobPath = process.env.KCI_JOB_PATH || "";
@@ -141,21 +142,11 @@ async function main() {
     form.append("video", new Blob([fs.readFileSync(file)], { type: "video/mp4" }), path.basename(mp4));
     const sent = await telegram("sendVideo", token, form);
     console.log(`Telegram: sent ${path.basename(mp4)} (${(fs.statSync(file).size / 1048576).toFixed(1)} MB).`);
-    // 26/11/2026 owner request: also post finished videos to the public channel
-    // (TELEGRAM_CHANNEL_ID, e.g. @koreacapitalinsight). Failure notices never go
-    // there. Reuses the uploaded file_id, so the video is not uploaded twice.
-    const channel = process.env.TELEGRAM_CHANNEL_ID?.trim();
-    if (channel && channel !== chatId) {
-      const fileId = sent?.result?.video?.file_id || sent?.result?.document?.file_id;
-      const post = new FormData();
-      post.append("chat_id", channel);
-      post.append("caption", caption);
-      post.append("supports_streaming", "true");
-      if (fileId) post.append("video", fileId);
-      else post.append("video", new Blob([fs.readFileSync(file)], { type: "video/mp4" }), path.basename(mp4));
-      await telegram("sendVideo", token, post);
-      console.log(`Telegram: posted to channel ${channel}.`);
-    }
+    // Owner decision: private review only. Never send video to a public channel.
+    const messageId = sent?.result?.message_id;
+    if (sent?.ok !== true || !Number.isInteger(messageId) || messageId <= 0) throw new Error("Telegram response lacks a valid acceptance receipt");
+    if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, "delivery_status=API_ACCEPTED\nmessage_id="+messageId+"\n");
+
   } else {
     const text = new FormData();
     text.append("chat_id", chatId);
