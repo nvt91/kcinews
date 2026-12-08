@@ -1,0 +1,21 @@
+name: KCI Local Shadow Pilot
+on:
+  pull_request:
+    paths:
+      - 'scripts/kci-local-shadow.mjs'
+      - 'scripts/test-kci-local-shadow.mjs'
+      - '.github/workflows/kci-local-shadow-test.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/kci-local-shadow.mjs
+      - run: node scripts/test-kci-local-shadow.mjs
+      # No Codex invocation, credentials, job writes, or video production in CI.
