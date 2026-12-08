@@ -239,7 +239,7 @@ jobs:
             out/
             public/voice/*.mp3
           if-no-files-found: warn
-          retention-days: 7
+          retention-days: 90
 
       - name: Notify when render finishes (review only, no publish)
         if: always() && steps.claim.outputs.proceed != 'false'
@@ -262,6 +262,7 @@ jobs:
       # owner's private Telegram chat. Review copy only; never publishes, never
       # blocks or retries the render. Skips silently until both secrets exist.
       - name: Deliver to owner's Telegram (review copy, not a publication)
+        id: telegram-review
         # Owner request 27/11/2026 (latest): videos go ONLY to the owner's private
         # Telegram chat; the public channel carries text news only.
         if: always() && steps.claim.outputs.proceed != 'false'
@@ -274,3 +275,15 @@ jobs:
           KCI_EDITION: ${{ github.event.issue.title || inputs.job }}
           KCI_JOB_PATH: ${{ env.KCI_SELECTED_JOB }}
         run: node scripts/send-telegram.mjs
+
+
+      - name: Persist Telegram API receipt separately from ChatGPT delivery
+        if: always() && steps.telegram-review.outputs.delivery_status == 'API_ACCEPTED' && (steps.claim.outputs.issue != '' || github.event.issue.number != '')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ steps.claim.outputs.issue || github.event.issue.number }}
+          MESSAGE_ID: ${{ steps.telegram-review.outputs.message_id }}
+        run: |
+          set -euo pipefail
+          [[ "$ISSUE" =~ ^[0-9]+$ && "$MESSAGE_ID" =~ ^[0-9]+$ ]] || exit 1
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body "<!-- KCI_TELEGRAM_API_ACCEPTED:${GITHUB_RUN_ID} --> Telegram private review API accepted message $MESSAGE_ID. Not evidence of owner receipt or ChatGPT delivery."
