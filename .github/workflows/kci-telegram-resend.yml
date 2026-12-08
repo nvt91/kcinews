@@ -1,7 +1,7 @@
 name: KCI Telegram resend (no Vbee, no render)
 
 # Re-sends an already rendered MP4 (from a KCI News Video run whose artifact is
-# still kept, i.e. under 2 days old) to the owner's Telegram with the current
+# still available) to the owner's Telegram with the current
 # post-ready caption. Costs nothing: no Vbee call, no re-render.
 
 on:
@@ -11,10 +11,6 @@ on:
         description: 'Run ID of a successful KCI News Video run (number in the run URL)'
         required: true
         type: string
-      post_channel:
-        description: 'Also post to the public Telegram channel'
-        type: boolean
-        default: false
 
 permissions:
   actions: read
@@ -52,5 +48,4 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           KCI_RESULT: success
-          TELEGRAM_CHANNEL_ID: ${{ inputs.post_channel && (vars.TELEGRAM_CHANNEL_ID || '@koreacapitalinsight') || '' }}
         run: node scripts/send-telegram.mjs
