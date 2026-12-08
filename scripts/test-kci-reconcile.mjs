@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import {dueSlots,classifyDelivery} from "./kci-reconcile.mjs";
+assert.deepEqual(dueSlots(8,29,"Tue"),[]);
+assert.deepEqual(dueSlots(8,30,"Tue").map(s=>s.edition),["kr-am"]);
+assert.deepEqual(dueSlots(10,0,"Sun").map(s=>s.edition),["kr-am"]);
+assert.equal(dueSlots(12,30,"Tue").at(-1).conditional,true);
+const r="123456";const comments=[{body:"<!-- KCI_RENDER_READY:"+r+" -->"},{body:"<!-- KCI_TELEGRAM_API_ACCEPTED:"+r+" -->"},{body:"KCI_OWNER_RECEIVED:"+r,user:{login:"other"}}];
+assert.deepEqual(classifyDelivery(comments,r),{render:true,telegram:true,chat:false,owner:false});
+comments.push({body:"<!-- KCI_CHAT_MP4_DELIVERED:"+r+" -->"},{body:"KCI_OWNER_RECEIVED:"+r,user:{login:"nvt91"}});
+assert.deepEqual(classifyDelivery(comments,r),{render:true,telegram:true,chat:true,owner:true});
+assert.equal(classifyDelivery(comments,"12345").telegram,false);
+console.log("KCI reconciliation tests passed");
