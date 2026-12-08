@@ -1,20 +1,16 @@
-name: KCI Cleanup — delete runs older than 2 days
+name: KCI Cleanup — protect review videos
 
-# Owner request 17/11/2026: render history is not needed after review, so every
-# day this deletes ALL completed workflow runs older than 2 days (success and
-# failure), including their logs and artifacts (rendered MP4/MP3). Deletion is
-# permanent. Issues, commits, jobs/ and editorial/ files are NOT touched.
-# Runs still queued or in progress are never deleted.
-
+# Owner update 08/12/2026: keep review evidence; never delete video runs here.
+# GitHub artifact expiration is separate; video workflow requests 90 days.
 on:
   schedule:
-    - cron: '17 19 * * *'   # 04:17 KST daily
+    - cron: '17 19 * * *'
   workflow_dispatch:
     inputs:
       days:
-        description: 'Delete completed runs older than this many days'
+        description: 'Age for cleanup of completed housekeeping runs only (minimum 30)'
         required: false
-        default: '2'
+        default: '30'
 
 permissions:
   actions: write
@@ -29,26 +25,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Delete completed runs older than the cutoff
+      - name: Remove only old housekeeping runs; preserve production and evidence
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          DAYS: ${{ inputs.days || '2' }}
+          DAYS: ${{ inputs.days || '30' }}
           SELF_RUN: ${{ github.run_id }}
         run: |
           set -euo pipefail
-          [[ "$DAYS" =~ ^[0-9]+$ ]] && (( DAYS >= 1 )) || { echo "::error::days must be a whole number >= 1"; exit 1; }
+          [[ "$DAYS" =~ ^[0-9]{1,3}$ ]] && (( 10#$DAYS >= 30 )) || { echo "::error::Minimum retention is 30 days"; exit 1; }
           cutoff="$(date -u -d "-${DAYS} days" +%Y-%m-%dT%H:%M:%SZ)"
-          echo "Deleting completed runs created before $cutoff"
+          # Exact path allowlist. Unknown workflows, video, preflight and delivery are protected.
           gh api --paginate "repos/$REPO/actions/runs?per_page=100&created=%3C$cutoff" \
-            --jq '.workflow_runs[] | select(.status=="completed") | .id' > runs.txt
+            --jq '.workflow_runs[] | select(.status=="completed" and .path==".github/workflows/kci-cleanup-runs.yml") | .id' > runs.txt
           deleted=0; failed=0
           while read -r id; do
-            [[ -z "$id" || "$id" == "$SELF_RUN" ]] && continue
+            [[ "$id" =~ ^[0-9]+$ && "$id" != "$SELF_RUN" ]] || continue
             if gh api -X DELETE "repos/$REPO/actions/runs/$id" --silent; then
               deleted=$((deleted+1))
             else
               failed=$((failed+1))
             fi
           done < runs.txt
-          echo "Deleted $deleted runs (failed $failed) older than $DAYS days." | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "Deleted $deleted housekeeping runs; failed $failed. Production protected." | tee -a "$GITHUB_STEP_SUMMARY"
+          (( failed == 0 ))
