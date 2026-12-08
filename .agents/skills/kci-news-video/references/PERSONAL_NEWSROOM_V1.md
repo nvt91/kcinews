@@ -1,3 +1,5 @@
+> Update 08/12/2026: for new scripts, use [FINANCIAL_NEWSROOM_V2.md](FINANCIAL_NEWSROOM_V2.md) as the controlling editorial style; preserve prior facts/source/voice and safety rules. Historical scripts stay unchanged.
+
 # KCI | PERSONAL FINANCIAL NEWSROOM V1 — OWNER EDITORIAL STYLE, 23/11/2026
 
 **Priority:** This instruction supersedes older scripted-news/CTA style in SCRIPT_FORMAT.md and HOOK_CTA.md, without replacing source verification, investment safety, Vbee/MP4 QC, scheduling, or owner approval.

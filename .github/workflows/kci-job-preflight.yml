@@ -13,6 +13,11 @@ on:
       - 'scripts/test-editorial-variety.mjs'
       - 'scripts/kci-auto-handoff.mjs'
       - 'scripts/test-kci-auto-handoff.mjs'
+      - 'scripts/check-newsroom-v2.mjs'
+      - 'scripts/test-newsroom-v2.mjs'
+      - 'scripts/send-telegram.mjs'
+      - '.github/workflows/kci-cleanup-runs.yml'
+      - '.github/workflows/kci-telegram-resend.yml'
       - '.github/workflows/kci-job-preflight.yml'
   pull_request:
     paths:
@@ -25,6 +30,11 @@ on:
       - 'scripts/test-editorial-variety.mjs'
       - 'scripts/kci-auto-handoff.mjs'
       - 'scripts/test-kci-auto-handoff.mjs'
+      - 'scripts/check-newsroom-v2.mjs'
+      - 'scripts/test-newsroom-v2.mjs'
+      - 'scripts/send-telegram.mjs'
+      - '.github/workflows/kci-cleanup-runs.yml'
+      - '.github/workflows/kci-telegram-resend.yml'
       - '.github/workflows/kci-job-preflight.yml'
   workflow_dispatch:
     inputs:
@@ -57,6 +67,10 @@ jobs:
         run: node scripts/test-editorial-variety.mjs
       - name: Test automatic handoff guard (offline; no TTS)
         run: node scripts/test-kci-auto-handoff.mjs
+      - name: Newsroom V2 advisory regression and delivery syntax checks
+        run: |
+          node scripts/test-newsroom-v2.mjs
+          node --check scripts/send-telegram.mjs
       - name: Validate the selected or changed production jobs BEFORE a paid video issue
         shell: bash
         env:
@@ -73,6 +87,7 @@ jobs:
             node scripts/validate-kci-job.mjs "$SELECTED_JOB"
             # Mirror the actual paid-workflow pre-TTS gate, without synthesizing.
             node scripts/run-job.mjs --mode=validate --job="$SELECTED_JOB"
+            node scripts/check-newsroom-v2.mjs "$SELECTED_JOB"
             node scripts/check-editorial-variety.mjs "$SELECTED_JOB" || echo "::warning::Editorial variety advisor unavailable; factual/schema validation passed."
             echo "KCI_HANDOFF_READY path=$SELECTED_JOB blob=$(git hash-object "$SELECTED_JOB") commit=$(git rev-parse HEAD)" | tee -a "$GITHUB_STEP_SUMMARY"
             { echo "### Kịch bản — $SELECTED_JOB"; echo; echo '```text'; node scripts/export-kci-script.mjs "$SELECTED_JOB"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
@@ -91,6 +106,7 @@ jobs:
               echo "Preflighting $filename"
               node scripts/validate-kci-job.mjs "$filename"
               node scripts/run-job.mjs --mode=validate --job="$filename"
+              node scripts/check-newsroom-v2.mjs "$filename"
               node scripts/check-editorial-variety.mjs "$filename" || echo "::warning::Editorial variety advisor unavailable; factual/schema validation passed."
               echo "KCI_HANDOFF_READY path=$filename blob=$(git hash-object "$filename") commit=$(git rev-parse HEAD)" | tee -a "$GITHUB_STEP_SUMMARY"
               { echo "### Kịch bản — $filename"; echo; echo '```text'; node scripts/export-kci-script.mjs "$filename"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
