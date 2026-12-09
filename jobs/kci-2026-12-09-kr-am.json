@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 2,
+  "id": "kci-2026-12-09-kr-am",
+  "articleId": "KCI-20261209-KR-AM",
+  "stream": "KR_NEWS",
+  "slot": "KR_AM",
+  "edition": "KR_NEWS / KR_AM — 09/12/2026 KST",
+  "format": "digest",
+  "dataAsOf": "2026-12-09T08:00:00+09:00",
+  "status": "REVIEW_REQUIRED",
+  "template": "KciNewsDaily",
+  "headline": "GDP Hàn Quốc quý III tăng 1,1%: thu nhập quốc dân tăng nhanh hơn sản lượng",
+  "scriptTitle": "GDP Hàn Quốc quý III tăng 1,1%: thu nhập quốc dân tăng nhanh hơn sản lượng",
+  "voiceProvider": "vieneu",
+  "voiceName": "Thùy Dung",
+  "voiceSpeed": 1,
+  "editingProfile": "KCI_EDIT_20261026_V1",
+  "metadata": {
+    "articleId": "KCI-20261209-KR-AM",
+    "stream": "KR_NEWS",
+    "slot": "KR_AM",
+    "reviewOnly": true,
+    "newsroomStyle": "FINANCIAL_NEWSROOM_V2",
+    "editorialAngle": "Phân biệt tăng trưởng sản lượng thực và thu nhập thực, không suy diễn sức mua hộ gia đình",
+    "articlePath": "editorial/2026-12-09/kr-am.md",
+    "eventKeys": [
+      "bok-q3-2026-gdp-gni-preliminary"
+    ],
+    "manualRecovery": "Owner reported missing morning videos on 09/12; same-day recovery, original cutoff, no historical replay"
+  },
+  "sourceDisclaimer": "Original 08:00 KST cutoff; BOK English official release and MoneyToday 08:00 search extracts agree. BOK calendar confirms release time. No KRX intraday prices or later reports used. Real GNI is not household disposable income. Source access here is indexed extracts; no PDF full-text analysis claimed.",
+  "sourceLedger": [
+    {
+      "id": "bok-gni",
+      "title": "Bank of Korea — Gross National Income Q3 2026 (Preliminary)",
+      "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400069&menuNo=400069&nttId=11067595&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+      "eventDate": "2026-12-09",
+      "checkedAt": "2026-12-09T11:42:00+09:00",
+      "kind": "primary",
+      "facts": [
+        "Real GDP grew 1.1% quarter-on-quarter in Q3 2026.",
+        "Real GNI increased 3.8% quarter-on-quarter."
+      ]
+    },
+    {
+      "id": "bok-calendar",
+      "title": "Bank of Korea — monthly statistical release calendar",
+      "url": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?date=2013-04&menuNo=200775",
+      "eventDate": "2026-12-09",
+      "checkedAt": "2026-12-09T11:42:00+09:00",
+      "kind": "primary",
+      "facts": [
+        "Preliminary Q3 national income scheduled at 08:00 KST on December 9."
+      ]
+    },
+    {
+      "id": "mt-gdp",
+      "title": "MoneyToday — Q3 GDP growth 1.1%, real national income up 3.8%, published 08:00 KST",
+      "url": "https://www.mt.co.kr/en/economy/2026/12/09/2026120907142554754",
+      "eventDate": "2026-12-09",
+      "checkedAt": "2026-12-09T11:42:00+09:00",
+      "kind": "secondary",
+      "facts": [
+        "Q3 real GDP growth 1.1%, real national income growth 3.8%; reported at 08:00 KST."
+      ]
+    }
+  ],
+  "hook": {
+    "spoken": "Kinh tế Hàn Quốc tăng trưởng một phẩy một phần trăm trong quý ba.",
+    "candidates": [
+      {
+        "style": "fact-and-stakes",
+        "text": "Kinh tế Hàn Quốc tăng trưởng một phẩy một phần trăm trong quý ba.",
+        "score": 45
+      },
+      {
+        "style": "financial-mechanism",
+        "text": "GDP Hàn Quốc quý III tăng 1,1%: thu nhập quốc dân tăng nhanh hơn sản lượng",
+        "score": 42
+      },
+      {
+        "style": "context",
+        "text": "Phân biệt tăng trưởng sản lượng thực và thu nhập thực, không suy diễn sức mua hộ gia đình",
+        "score": 40
+      }
+    ]
+  },
+  "cta": {
+    "type": "comment",
+    "question": "Theo mọi người, chỉ báo nào sẽ phản ánh rõ hơn sức lan tỏa của tăng trưởng Hàn Quốc?",
+    "spoken": "Theo mọi người, chỉ báo nào sẽ phản ánh rõ hơn sức lan tỏa của tăng trưởng Hàn Quốc? Cùng trao đổi ở phần bình luận nhé!",
+    "screenHeadline": "TÍN HIỆU NÀO ĐÁNG THEO DÕI?",
+    "screenSubline": "Chia sẻ góc nhìn của bạn"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "GDP HÀN QUỐC TĂNG 1,1%",
+      "screenText": "GDP HÀN QUỐC TĂNG 1,1%",
+      "eyebrow": "HÀN QUỐC · SÁNG 09/12",
+      "headline": "GDP HÀN QUỐC TĂNG 1,1%",
+      "summary": "Quý III/2026 · so với quý trước",
+      "voiceText": "Kinh tế Hàn Quốc tăng trưởng một phẩy một phần trăm trong quý ba. Nhưng số liệu công bố sáng nay còn cho thấy một điểm đáng chú ý hơn: thu nhập quốc dân thực tăng nhanh hơn sản lượng. Hai con số này nói gì về chất lượng tăng trưởng?",
+      "source": "bok-gni · bok-calendar · mt-gdp",
+      "sourceIds": [
+        "bok-gni",
+        "bok-calendar",
+        "mt-gdp"
+      ],
+      "visual": {
+        "kind": "spotlight",
+        "value": "+1,1%",
+        "qualifier": "GDP thực · quý III so với quý II"
+      },
+      "stats": []
+    },
+    {
+      "id": "context",
+      "title": "THU NHẬP TĂNG NHANH HƠN",
+      "screenText": "THU NHẬP TĂNG NHANH HƠN",
+      "eyebrow": "HÀN QUỐC · SÁNG 09/12",
+      "headline": "THU NHẬP TĂNG NHANH HƠN",
+      "summary": "GNI thực +3,8% · GDP thực +1,1%",
+      "voiceText": "Theo báo cáo sơ bộ của Ngân hàng Trung ương Hàn Quốc công bố lúc tám giờ, thu nhập quốc dân thực tăng ba phẩy tám phần trăm so với quý trước. Trong khi GDP đo sản lượng tạo ra trong nền kinh tế, thu nhập quốc dân thực còn phản ánh sức mua của thu nhập quốc dân.",
+      "source": "bok-gni · mt-gdp",
+      "sourceIds": [
+        "bok-gni",
+        "mt-gdp"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "GDP thực",
+            "value": 1.1,
+            "display": "+1,1%"
+          },
+          {
+            "label": "GNI thực",
+            "value": 3.8,
+            "display": "+3,8%"
+          }
+        ]
+      },
+      "stats": []
+    },
+    {
+      "id": "meaning",
+      "title": "SẢN LƯỢNG KHÁC THU NHẬP",
+      "screenText": "SẢN LƯỢNG KHÁC THU NHẬP",
+      "eyebrow": "HÀN QUỐC · SÁNG 09/12",
+      "headline": "SẢN LƯỢNG KHÁC THU NHẬP",
+      "summary": "Điều kiện thương mại và thu nhập từ nước ngoài",
+      "voiceText": "Khoảng cách giữa hai chỉ tiêu có ý nghĩa kinh tế. Chẳng hạn, khi giá hàng xuất khẩu cải thiện so với giá hàng nhập khẩu, sức mua của thu nhập có thể tăng nhanh hơn sản lượng. Tuy vậy, chỉ hai con số tổng hợp chưa đủ để xác định toàn bộ nguyên nhân, cũng không có nghĩa thu nhập của mọi gia đình tăng tương ứng.",
+      "source": "bok-gni · mt-gdp",
+      "sourceIds": [
+        "bok-gni",
+        "mt-gdp"
+      ],
+      "visual": {
+        "kind": "generic"
+      },
+      "stats": []
+    },
+    {
+      "id": "outro",
+      "title": "TĂNG TRƯỞNG CÓ LAN TỎA?",
+      "screenText": "TĂNG TRƯỞNG CÓ LAN TỎA?",
+      "eyebrow": "HÀN QUỐC · SÁNG 09/12",
+      "headline": "TĂNG TRƯỞNG CÓ LAN TỎA?",
+      "summary": "Tiêu dùng · thu nhập hộ gia đình · đầu tư",
+      "voiceText": "Với thị trường Hàn Quốc, điều cần kiểm chứng tiếp theo là liệu tăng trưởng có chuyển thành nhu cầu trong nước và kết quả kinh doanh rộng hơn hay không. Các số liệu tiêu dùng, thu nhập hộ gia đình và đầu tư sẽ giúp làm rõ câu chuyện đó. Báo cáo hôm nay vẫn là số liệu sơ bộ của quý ba, không phải kết quả quý bốn.",
+      "source": "bok-gni · bok-calendar",
+      "sourceIds": [
+        "bok-gni",
+        "bok-calendar"
+      ],
+      "visual": {
+        "kind": "closing",
+        "bullets": [
+          "Tiêu dùng",
+          "Thu nhập hộ gia đình",
+          "Đầu tư"
+        ]
+      },
+      "stats": []
+    }
+  ],
+  "voiceTestText": "Kinh tế Hàn Quốc tăng trưởng một phẩy một phần trăm trong quý ba.",
+  "caption": "GDP Hàn Quốc quý III tăng 1,1%, thu nhập quốc dân thực tăng 3,8%. Hai con số nói gì về nền kinh tế? #KinhTeHanQuoc #GDP"
+}
