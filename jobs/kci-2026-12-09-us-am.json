@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 2,
+  "id": "kci-2026-12-09-us-am",
+  "articleId": "KCI-20261209-US-AM",
+  "stream": "GLOBAL_US",
+  "slot": "US_AM",
+  "edition": "GLOBAL_US / US_AM — 09/12/2026 KST",
+  "format": "digest",
+  "dataAsOf": "2026-12-09T09:00:00+09:00",
+  "status": "REVIEW_REQUIRED",
+  "template": "KciNewsDaily",
+  "headline": "Phố Wall phục hồi trước quyết định Fed: liệu nhịp hồi có lan sang Hàn Quốc?",
+  "scriptTitle": "Phố Wall phục hồi trước quyết định Fed: liệu nhịp hồi có lan sang Hàn Quốc?",
+  "voiceProvider": "vieneu",
+  "voiceName": "Thùy Dung",
+  "voiceSpeed": 1,
+  "editingProfile": "KCI_EDIT_20261026_V1",
+  "metadata": {
+    "articleId": "KCI-20261209-US-AM",
+    "stream": "GLOBAL_US",
+    "slot": "US_AM",
+    "reviewOnly": true,
+    "newsroomStyle": "FINANCIAL_NEWSROOM_V2",
+    "editorialAngle": "Công nghệ kéo chỉ số Mỹ lên nhưng chính sách Fed vẫn là biến số định giá và dòng vốn",
+    "articlePath": "editorial/2026-12-09/us-am.md",
+    "eventKeys": [
+      "us-close-2026-12-08",
+      "fomc-dec-2026"
+    ],
+    "manualRecovery": "Owner reported missing morning videos on 09/12; same-day recovery, original cutoff, no historical replay"
+  },
+  "sourceDisclaimer": "Same-day recovery preserves 09:00 KST original cutoff: last completed US session Dec 8 and Fed meeting schedule only. AP closing report timestamp 16:49 EST Dec 8; Reuters syndication reports same close. Indexed extracts corroborate, full AP/Reuters/Fed direct pages failed to open in this turn. No post-cutoff Korean open prices, no assertion of Fed decision or chip index change. Interpretation is conditional.",
+  "sourceLedger": [
+    {
+      "id": "ap-close",
+      "title": "AP via Yahoo Finance — US stock indexes 08/12, published 16:49 EST",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214925198.html",
+      "eventDate": "2026-12-08",
+      "checkedAt": "2026-12-09T11:42:00+09:00",
+      "kind": "secondary",
+      "facts": [
+        "Technology stocks rebounded after a two-day selloff; Nasdaq up around 0.8%.",
+        "S&P 500 rose 34.54 points, about 0.5%, to 7,257.08."
+      ]
+    },
+    {
+      "id": "investing-close",
+      "title": "Investing.com — US stocks higher at close, Dow +0.63%",
+      "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750",
+      "eventDate": "2026-12-08",
+      "checkedAt": "2026-12-09T11:42:00+09:00",
+      "kind": "secondary",
+      "facts": [
+        "Dow +0.63%, S&P 500 +0.48%, Nasdaq Composite +0.84%.",
+        "Decliners outnumbered advancers on NYSE and Nasdaq."
+      ]
+    },
+    {
+      "id": "fed-calendar",
+      "title": "Federal Reserve — December 2026 calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "eventDate": "2026-12-09",
+      "checkedAt": "2026-12-09T11:42:00+09:00",
+      "kind": "primary",
+      "facts": [
+        "FOMC meeting December 8–9; decision scheduled December 9 US time, not yet announced at 09:00 KST on December 9."
+      ]
+    },
+    {
+      "id": "reuters-close",
+      "title": "Reuters via Metrobank — Wall Street indexes advance as tech rebounds",
+      "url": "https://wealthinsights.metrobank.com.ph/news/us-stocks-wall-street-indexes-advance-as-tech-rebounds-investors-await-fed-decision",
+      "eventDate": "2026-12-08",
+      "checkedAt": "2026-12-09T11:42:00+09:00",
+      "kind": "secondary",
+      "facts": [
+        "Closing report confirms Dow +0.63%, S&P 500 +0.48%, Nasdaq +0.84%; technology rebound ahead of Fed decision."
+      ]
+    }
+  ],
+  "hook": {
+    "spoken": "Phố Wall đã phục hồi trước quyết định lãi suất của Fed.",
+    "candidates": [
+      {
+        "style": "fact-and-stakes",
+        "text": "Phố Wall đã phục hồi trước quyết định lãi suất của Fed.",
+        "score": 45
+      },
+      {
+        "style": "financial-mechanism",
+        "text": "Phố Wall phục hồi trước quyết định Fed: liệu nhịp hồi có lan sang Hàn Quốc?",
+        "score": 42
+      },
+      {
+        "style": "context",
+        "text": "Công nghệ kéo chỉ số Mỹ lên nhưng chính sách Fed vẫn là biến số định giá và dòng vốn",
+        "score": 40
+      }
+    ]
+  },
+  "cta": {
+    "type": "comment",
+    "question": "Theo mọi người, tín hiệu nào từ Fed sẽ đáng chú ý nhất với thị trường Hàn Quốc?",
+    "spoken": "Theo mọi người, tín hiệu nào từ Fed sẽ đáng chú ý nhất với thị trường Hàn Quốc? Cùng trao đổi ở phần bình luận nhé!",
+    "screenHeadline": "TÍN HIỆU NÀO ĐÁNG THEO DÕI?",
+    "screenSubline": "Chia sẻ góc nhìn của bạn"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "PHỐ WALL PHỤC HỒI",
+      "screenText": "PHỐ WALL PHỤC HỒI",
+      "eyebrow": "PHỐ WALL · SÁNG 09/12",
+      "headline": "PHỐ WALL PHỤC HỒI",
+      "summary": "Phiên Mỹ 08/12 · trước quyết định Fed",
+      "voiceText": "Phố Wall đã phục hồi trước quyết định lãi suất của Fed. Nhóm công nghệ trở lại dẫn dắt thị trường sau hai phiên bị bán mạnh. Nhưng chỉ số đi lên chưa có nghĩa mọi nhóm cổ phiếu đã đồng loạt phục hồi.",
+      "source": "ap-close · investing-close · reuters-close",
+      "sourceIds": [
+        "ap-close",
+        "investing-close",
+        "reuters-close"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "Dow Jones",
+            "value": 0.63,
+            "display": "+0,63%"
+          },
+          {
+            "label": "S&P 500",
+            "value": 0.48,
+            "display": "+0,48%"
+          },
+          {
+            "label": "Nasdaq",
+            "value": 0.84,
+            "display": "+0,84%"
+          }
+        ]
+      },
+      "stats": []
+    },
+    {
+      "id": "breadth",
+      "title": "CHỈ SỐ TĂNG, ĐỘ RỘNG YẾU",
+      "screenText": "CHỈ SỐ TĂNG, ĐỘ RỘNG YẾU",
+      "eyebrow": "PHỐ WALL · SÁNG 09/12",
+      "headline": "CHỈ SỐ TĂNG, ĐỘ RỘNG YẾU",
+      "summary": "Số mã giảm vẫn nhiều hơn số mã tăng",
+      "voiceText": "Kết thúc phiên tám tháng mười hai, Nasdaq tăng gần không phẩy tám phần trăm, trong khi cả Dow Jones và S&P năm trăm cùng đi lên. Tuy nhiên, số cổ phiếu giảm vẫn nhiều hơn số tăng trên cả hai sàn lớn. Nói cách khác, sự phục hồi của một số cổ phiếu lớn có thể che đi áp lực còn tồn tại ở phần còn lại của thị trường.",
+      "source": "ap-close · investing-close · reuters-close",
+      "sourceIds": [
+        "ap-close",
+        "investing-close",
+        "reuters-close"
+      ],
+      "visual": {
+        "kind": "generic"
+      },
+      "stats": []
+    },
+    {
+      "id": "fed",
+      "title": "TÂM ĐIỂM CHUYỂN SANG FED",
+      "screenText": "TÂM ĐIỂM CHUYỂN SANG FED",
+      "eyebrow": "PHỐ WALL · SÁNG 09/12",
+      "headline": "TÂM ĐIỂM CHUYỂN SANG FED",
+      "summary": "FOMC 08–09/12 · chưa có quyết định",
+      "voiceText": "Tâm điểm tiếp theo là cuộc họp cuối năm của Fed. Điều thị trường cần biết không chỉ là quyết định lãi suất lần này, mà còn là định hướng chính sách trong năm tới. Nếu kỳ vọng lãi suất tăng lên, chi phí vốn và mức chiết khấu lợi nhuận tương lai cũng có thể tăng, tạo áp lực cho nhóm cổ phiếu tăng trưởng.",
+      "source": "fed-calendar · reuters-close",
+      "sourceIds": [
+        "fed-calendar",
+        "reuters-close"
+      ],
+      "visual": {
+        "kind": "generic"
+      },
+      "stats": []
+    },
+    {
+      "id": "outro",
+      "title": "HÀN QUỐC THEO DÕI GÌ?",
+      "screenText": "HÀN QUỐC THEO DÕI GÌ?",
+      "eyebrow": "PHỐ WALL · SÁNG 09/12",
+      "headline": "HÀN QUỐC THEO DÕI GÌ?",
+      "summary": "Lợi suất Mỹ · USD/KRW · bán dẫn",
+      "voiceText": "Với Hàn Quốc, sự phục hồi của công nghệ Mỹ là một tín hiệu, nhưng không phải bảo đảm cho diễn biến của Samsung hay SK hynix. Kết quả cuộc họp Fed, lợi suất trái phiếu Mỹ và tỷ giá đô la trên won mới là những biến số cần theo dõi để đánh giá dòng vốn và định giá. Bản tin này sử dụng kết quả phiên Mỹ ngày tám tháng mười hai, trước khi Fed công bố quyết định.",
+      "source": "fed-calendar · ap-close · investing-close",
+      "sourceIds": [
+        "fed-calendar",
+        "ap-close",
+        "investing-close"
+      ],
+      "visual": {
+        "kind": "closing",
+        "bullets": [
+          "Lợi suất Mỹ",
+          "USD/KRW",
+          "Bán dẫn"
+        ]
+      },
+      "stats": []
+    }
+  ],
+  "voiceTestText": "Phố Wall đã phục hồi trước quyết định lãi suất của Fed.",
+  "caption": "Phố Wall hồi phục trước quyết định Fed. Hàn Quốc cần theo dõi gì? #PhoWall"
+}
