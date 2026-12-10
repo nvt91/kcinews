@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 2,
+  "id": "kci-2026-12-10-kr-close",
+  "articleId": "KCI-20261210-KR-CLOSE",
+  "stream": "KR_NEWS",
+  "slot": "KR_CLOSE",
+  "edition": "KR_NEWS / KR_CLOSE — 10/12/2026 KST",
+  "format": "digest",
+  "dataAsOf": "2026-12-10T17:00:00+09:00",
+  "status": "REVIEW_REQUIRED",
+  "template": "KciNewsDaily",
+  "headline": "KOSPI phục hồi 1,71% nhưng đà tăng thu hẹp khi khối ngoại bán ròng",
+  "scriptTitle": "KOSPI phục hồi 1,71% nhưng đà tăng thu hẹp khi khối ngoại bán ròng",
+  "voiceProvider": "vieneu",
+  "voiceName": "Thùy Dung",
+  "voiceSpeed": 1,
+  "editingProfile": "KCI_EDIT_20261026_V1",
+  "metadata": {
+    "articleId": "KCI-20261210-KR-CLOSE",
+    "stream": "KR_NEWS",
+    "slot": "KR_CLOSE",
+    "reviewOnly": true,
+    "newsroomStyle": "FINANCIAL_NEWSROOM_V2",
+    "editorialAngle": "Phân biệt nhịp hồi do bán dẫn với sự đồng thuận dòng vốn; so sánh mở cửa và đóng cửa",
+    "articlePath": "editorial/2026-12-10/kr-close.md",
+    "eventKeys": [
+      "krx-close-2026-12-10",
+      "krx-flow-2026-12-10"
+    ],
+    "dedupScope": "Jobs directory and issue/run history Dec 3–10; four prior dated jobs plus Dec 9 morning reviewed; no current-day job or claim. Prior Fed preview is context only."
+  },
+  "sourceDisclaimer": "KRX regular session closing data corroborated by two independent reports citing KRX; direct KRX extract not obtained. Conflicting net flow amounts and breadth omitted. No NXT after-hours data. Fed primary statement verified; market explanations attributed to reporting.",
+  "sourceLedger": [
+    {
+      "id": "yonhap-close",
+      "title": "Yonhap — KOSPI close, 16:04 KST",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261210149451008",
+      "eventDate": "2026-12-10",
+      "checkedAt": "2026-12-10T17:02:46+09:00",
+      "kind": "secondary",
+      "facts": [
+        "KRX KOSPI closed 5351.09 (+1.71%), opened 5424.23 (+3.10%); KOSDAQ closed 733.78 (+1.26%).",
+        "Samsung Electronics +2.47%, SK hynix +3.17%; foreign investors net sold; institutions and other corporations net bought.",
+        "US chip strength and upcoming US CPI were cited as market factors."
+      ]
+    },
+    {
+      "id": "newspim-close",
+      "title": "Newspim — closing market report, 15:46 KST",
+      "url": "https://www.newspim.com/news/view/20261210001022",
+      "eventDate": "2026-12-10",
+      "checkedAt": "2026-12-10T17:02:46+09:00",
+      "kind": "secondary",
+      "facts": [
+        "Confirms KOSPI opening and closing, KOSDAQ closing and both chip stock returns.",
+        "Foreign investors turned net sellers; institutions net bought. Nvidia filing and Broadcom results cited as catalysts."
+      ]
+    },
+    {
+      "id": "fed-fomc",
+      "title": "Federal Reserve — December 9 FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "eventDate": "2026-12-09",
+      "checkedAt": "2026-12-10T17:02:46+09:00",
+      "kind": "primary",
+      "facts": [
+        "At 14:00 EST (04:00 KST December 10), Fed raised target range 25 basis points to 4–4.25%."
+      ]
+    }
+  ],
+  "hook": {
+    "spoken": "KOSPI lấy lại mốc năm nghìn ba trăm điểm.",
+    "candidates": [
+      {
+        "style": "fact-and-stakes",
+        "text": "KOSPI lấy lại mốc năm nghìn ba trăm điểm.",
+        "score": 45
+      },
+      {
+        "style": "contrast",
+        "text": "KOSPI tăng mạnh nhưng không giữ được đà đầu phiên.",
+        "score": 43
+      },
+      {
+        "style": "flow",
+        "text": "Bán dẫn kéo KOSPI lên dù khối ngoại bán ròng.",
+        "score": 42
+      }
+    ]
+  },
+  "cta": {
+    "type": "comment",
+    "question": "Theo mọi người, tín hiệu nào sẽ xác nhận nhịp phục hồi này?",
+    "spoken": "Theo mọi người, tín hiệu nào sẽ xác nhận nhịp phục hồi này?",
+    "screenHeadline": "NHỊP HỒI CÓ BỀN VỮNG?",
+    "screenSubline": "Chia sẻ góc nhìn của bạn"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "KOSPI LẤY LẠI 5.300",
+      "screenText": "KOSPI LẤY LẠI 5.300",
+      "eyebrow": "HÀN QUỐC · CHIỀU 10/12",
+      "headline": "KOSPI LẤY LẠI 5.300",
+      "summary": "Phiên chính KRX · 10/12",
+      "voiceText": "KOSPI lấy lại mốc năm nghìn ba trăm điểm. Nhưng mức tăng cuối phiên thấp hơn đáng kể so với lúc mở cửa. Đây là điểm cần chú ý khi đánh giá sức mạnh của nhịp hồi hôm nay.",
+      "source": "yonhap-close · newspim-close",
+      "sourceIds": [
+        "yonhap-close",
+        "newspim-close"
+      ],
+      "visual": {
+        "kind": "spotlight",
+        "value": "+1,71%",
+        "qualifier": "KOSPI · đóng cửa 5.351,09 điểm"
+      },
+      "stats": []
+    },
+    {
+      "id": "context",
+      "title": "ĐÀ TĂNG THU HẸP",
+      "screenText": "ĐÀ TĂNG THU HẸP",
+      "eyebrow": "HÀN QUỐC · CHIỀU 10/12",
+      "headline": "ĐÀ TĂNG THU HẸP",
+      "summary": "Mở cửa +3,10% · đóng cửa +1,71%",
+      "voiceText": "Sau phiên giảm hôm qua, thị trường mở cửa tăng hơn ba phần trăm. Đến khi kết thúc giao dịch chính, KOSPI chỉ còn tăng một phẩy bảy mốt phần trăm. KOSDAQ cũng phục hồi, nhưng không giữ được toàn bộ mức tăng đầu ngày.",
+      "source": "yonhap-close · newspim-close",
+      "sourceIds": [
+        "yonhap-close",
+        "newspim-close"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "KOSPI mở cửa",
+            "value": 3.1,
+            "display": "+3,10%"
+          },
+          {
+            "label": "KOSPI đóng cửa",
+            "value": 1.71,
+            "display": "+1,71%"
+          },
+          {
+            "label": "KOSDAQ đóng cửa",
+            "value": 1.26,
+            "display": "+1,26%"
+          }
+        ]
+      },
+      "stats": []
+    },
+    {
+      "id": "chips",
+      "title": "BÁN DẪN DẪN DẮT",
+      "screenText": "BÁN DẪN DẪN DẮT",
+      "eyebrow": "HÀN QUỐC · CHIỀU 10/12",
+      "headline": "BÁN DẪN DẪN DẮT",
+      "summary": "Samsung Electronics · SK hynix",
+      "voiceText": "Động lực nổi bật đến từ nhóm bán dẫn. Theo các báo cáo thị trường, kết quả kinh doanh của Broadcom và việc Nvidia nộp báo cáo quý đã hỗ trợ tâm lý đối với cổ phiếu công nghệ. Samsung Electronics và SK hynix cùng tăng giá. Với thị trường Hàn Quốc, kỳ vọng về nhu cầu chip AI có ảnh hưởng lớn đến các doanh nghiệp vốn hóa cao.",
+      "source": "yonhap-close · newspim-close",
+      "sourceIds": [
+        "yonhap-close",
+        "newspim-close"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "bars": [
+          {
+            "label": "Samsung Electronics",
+            "value": 2.47,
+            "display": "+2,47%"
+          },
+          {
+            "label": "SK hynix",
+            "value": 3.17,
+            "display": "+3,17%"
+          }
+        ]
+      },
+      "stats": []
+    },
+    {
+      "id": "flow",
+      "title": "KHỐI NGOẠI VẪN BÁN",
+      "screenText": "KHỐI NGOẠI VẪN BÁN",
+      "eyebrow": "HÀN QUỐC · CHIỀU 10/12",
+      "headline": "KHỐI NGOẠI VẪN BÁN",
+      "summary": "Tổ chức mua ròng · khối ngoại bán ròng",
+      "voiceText": "Tuy nhiên, dòng tiền chưa đồng thuận với đà tăng của chỉ số. Khối ngoại bán ròng trên KOSPI, trong khi nhà đầu tư tổ chức mua ròng. Cùng lúc, Fed vừa nâng lãi suất thêm một phần tư điểm phần trăm. Chi phí vốn cao hơn có thể hạn chế mức định giá mà nhà đầu tư sẵn sàng chấp nhận.",
+      "source": "yonhap-close · newspim-close · fed-fomc",
+      "sourceIds": [
+        "yonhap-close",
+        "newspim-close",
+        "fed-fomc"
+      ],
+      "visual": {
+        "kind": "generic"
+      },
+      "stats": []
+    },
+    {
+      "id": "outro",
+      "title": "TÍN HIỆU PHIÊN TỚI",
+      "screenText": "TÍN HIỆU PHIÊN TỚI",
+      "eyebrow": "HÀN QUỐC · CHIỀU 10/12",
+      "headline": "TÍN HIỆU PHIÊN TỚI",
+      "summary": "Dòng vốn ngoại · lạm phát Mỹ",
+      "voiceText": "Như vậy, phiên hôm nay cho thấy sức bật của bán dẫn, nhưng chưa đủ để xác nhận một xu hướng phục hồi bền vững. Số liệu lạm phát Mỹ và khả năng khối ngoại quay lại mua ròng là hai tín hiệu đáng theo dõi trong phiên tiếp theo.",
+      "source": "yonhap-close · newspim-close",
+      "sourceIds": [
+        "yonhap-close",
+        "newspim-close"
+      ],
+      "visual": {
+        "kind": "closing",
+        "bullets": [
+          "Dòng vốn ngoại",
+          "Lạm phát Mỹ",
+          "Sức mạnh nhóm bán dẫn"
+        ]
+      },
+      "stats": []
+    }
+  ],
+  "voiceTestText": "KOSPI lấy lại mốc năm nghìn ba trăm điểm.",
+  "caption": "KOSPI phục hồi 1,71% nhờ nhóm bán dẫn, nhưng khối ngoại vẫn bán ròng. Liệu nhịp hồi có kéo dài? #ChungKhoanHanQuoc #KOSPI"
+}
